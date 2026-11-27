@@ -1,0 +1,74 @@
+{
+  "app": "bill-walsh-cfb-95-elevated",
+  "tool": "patches",
+  "version": 1,
+  "original": {
+    "name": "Bill Walsh College Football 95 (USA)",
+    "sha1": "2ae000f45474b3cdedd08eeca7f5e195959ba689"
+  },
+  "contents": [
+    {
+      "id": "elevated",
+      "label": "Elevated: 1994 Season Edition",
+      "about": "Every Elevated feature, including Fixed Fatigue and the original-game fixes, with all 107 I-A teams of 1994, their rosters and conferences, the real 1994 schedule and the 19 bowls. 4 MB ROM, 32 KB save RAM."
+    },
+    {
+      "id": "elevated-2026",
+      "label": "Elevated: 2026 Season Edition",
+      "about": "Every Elevated feature, including Fixed Fatigue and the original-game fixes, plus all 138 FBS teams with 2026 rosters and conferences, conference title games, the playoff and the 2026 clock and overtime rules. 4 MB ROM, 32 KB save RAM."
+    },
+    {
+      "id": "fixes",
+      "label": "Fatigue fix and bug fixes",
+      "about": "Only the fatigue fix and fixes for the original game's bugs: the 2-point conversion kickoff, pitches to fast backs and the season sim. No other gameplay changes. Original teams, 1994 rosters and title screen."
+    },
+    {
+      "id": "fatigue",
+      "label": "Fatigue only",
+      "about": "Only the fatigue fix (or no fatigue). No other gameplay changes. Original teams, 1994 rosters and title screen."
+    }
+  ],
+  "fatigue": [
+    {
+      "id": "fixed",
+      "label": "Fixed Fatigue",
+      "about": "Recommended. Every player tires from what he does on the field and recovers between plays."
+    },
+    {
+      "id": "none",
+      "label": "No Fatigue",
+      "about": "Energy never drops. Nothing else changes: the original game with 1994 rosters and no other gameplay changes."
+    }
+  ],
+  "releases": [
+    {
+      "version": "v2.2.0-rc.6",
+      "name": "Elevated v2.2.0-rc.6",
+      "date": "2026-11-27",
+      "patches": [
+        {
+          "content": "elevated-2026",
+          "fatigue": "fixed",
+          "name": "Elevated 2026 Season Edition v2.2.0-rc.6 (Fixed Fatigue)",
+          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_2026_Season_v2_2_0-rc_6.bps",
+          "size": 1144037,
+          "sha256": "f158bfd66d024db9303b8c95d2377e04d120143728470f314ccc70fa5802559c",
+          "rom": "3e74ee074493ceb3b10a8f6bbfa9cec9dcac386f",
+          "serial": 129,
+          "midSeasonFrom": 72
+        },
+        {
+          "content": "elevated",
+          "fatigue": "fixed",
+          "name": "Elevated 1994 Season Edition v2.2.0-rc.6 (Fixed Fatigue)",
+          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_1994_Season_v2_2_0-rc_6.bps",
+          "size": 973964,
+          "sha256": "5f6f496bb75c9e6ff11cb1ed60ce0ab54321a656eaaf83f2cc4685015302d861",
+          "rom": "3c9bf78dde5c516329bdd1bec498778eec310b64",
+          "serial": 120,
+          "midSeasonFrom": 73
+        }
+      ]
+    }
+  ]
+}
