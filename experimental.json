@@ -42,30 +42,30 @@
   ],
   "releases": [
     {
-      "version": "v2.2.0-rc.6",
-      "name": "Elevated v2.2.0-rc.6",
-      "date": "2026-11-27",
+      "version": "v2.2.0-rc.7",
+      "name": "Elevated v2.2.0-rc.7",
+      "date": "2026-11-30",
       "patches": [
         {
           "content": "elevated-2026",
           "fatigue": "fixed",
-          "name": "Elevated 2026 Season Edition v2.2.0-rc.6 (Fixed Fatigue)",
-          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_2026_Season_v2_2_0-rc_6.bps",
-          "size": 1144037,
-          "sha256": "f158bfd66d024db9303b8c95d2377e04d120143728470f314ccc70fa5802559c",
-          "rom": "3e74ee074493ceb3b10a8f6bbfa9cec9dcac386f",
-          "serial": 129,
+          "name": "Elevated 2026 Season Edition v2.2.0-rc.7 (Fixed Fatigue)",
+          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_2026_Season_v2_2_0-rc_7.bps",
+          "size": 1153547,
+          "sha256": "bed28c0626c91bcc8a4890153c213723ed56e187f5b61d1f76c035386b10bb65",
+          "rom": "331c06df7fb9a02f79233f9e031dfa2489230b2c",
+          "serial": 131,
           "midSeasonFrom": 72
         },
         {
           "content": "elevated",
           "fatigue": "fixed",
-          "name": "Elevated 1994 Season Edition v2.2.0-rc.6 (Fixed Fatigue)",
-          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_1994_Season_v2_2_0-rc_6.bps",
-          "size": 973964,
-          "sha256": "5f6f496bb75c9e6ff11cb1ed60ce0ab54321a656eaaf83f2cc4685015302d861",
-          "rom": "3c9bf78dde5c516329bdd1bec498778eec310b64",
-          "serial": 120,
+          "name": "Elevated 1994 Season Edition v2.2.0-rc.7 (Fixed Fatigue)",
+          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_1994_Season_v2_2_0-rc_7.bps",
+          "size": 982742,
+          "sha256": "25e19fc23ba358e6db0f7b867c7e625804f61cff13452c63b8184e70feba66eb",
+          "rom": "2d1fe94df6dc59e7fb4e399f3912c1fa94b3754a",
+          "serial": 122,
           "midSeasonFrom": 73
         }
       ]
