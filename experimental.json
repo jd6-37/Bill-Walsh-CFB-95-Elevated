@@ -42,30 +42,30 @@
   ],
   "releases": [
     {
-      "version": "v2.2.0-rc.12",
-      "name": "Elevated v2.2.0-rc.12",
+      "version": "v2.2.0-rc.13",
+      "name": "Elevated v2.2.0-rc.13",
       "date": "2026-12-02",
       "patches": [
         {
           "content": "elevated-2026",
           "fatigue": "fixed",
-          "name": "Elevated 2026 Season Edition v2.2.0-rc.12 (Fixed Fatigue)",
-          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_2026_Season_v2_2_0-rc_12.bps",
+          "name": "Elevated 2026 Season Edition v2.2.0-rc.13 (Fixed Fatigue)",
+          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_2026_Season_v2_2_0-rc_13.bps",
           "size": 1154578,
-          "sha256": "e6921eeb36824228fae739a50f7abdfbae3b65f66917fcafa15aa594c55c517a",
-          "rom": "741bbd21b422226dad4094f7f23b904a9f0329ca",
-          "serial": 141,
+          "sha256": "8f6e20c3abbe7ea11ef4a2c4e04e47f728a2dd3e1c4b089d7f846a36409d47fd",
+          "rom": "fdda48a8fdbf38d6d4f694d67e22f6beeb6f9377",
+          "serial": 143,
           "midSeasonFrom": 72
         },
         {
           "content": "elevated",
           "fatigue": "fixed",
-          "name": "Elevated 1994 Season Edition v2.2.0-rc.12 (Fixed Fatigue)",
-          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_1994_Season_v2_2_0-rc_12.bps",
-          "size": 984161,
-          "sha256": "aaccf162996ee8aa567b0c0e4c614d9ea52554beedb9419f877893790431b949",
-          "rom": "e04ac553dd5be9e4a742c70a19f623ad490c8696",
-          "serial": 132,
+          "name": "Elevated 1994 Season Edition v2.2.0-rc.13 (Fixed Fatigue)",
+          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_1994_Season_v2_2_0-rc_13.bps",
+          "size": 984162,
+          "sha256": "6b84a1cd2b454c1458940e52a97f6bf26d96b62c4f0ed58c95d68915754c283d",
+          "rom": "3b856573dc8adbabbbd4c4dbc5634355266fbdb2",
+          "serial": 134,
           "midSeasonFrom": 73
         }
       ]
