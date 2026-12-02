@@ -42,30 +42,30 @@
   ],
   "releases": [
     {
-      "version": "v2.2.0-rc.13",
-      "name": "Elevated v2.2.0-rc.13",
+      "version": "v2.2.0-rc.14",
+      "name": "Elevated v2.2.0-rc.14",
       "date": "2026-12-02",
       "patches": [
         {
           "content": "elevated-2026",
           "fatigue": "fixed",
-          "name": "Elevated 2026 Season Edition v2.2.0-rc.13 (Fixed Fatigue)",
-          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_2026_Season_v2_2_0-rc_13.bps",
-          "size": 1154578,
-          "sha256": "8f6e20c3abbe7ea11ef4a2c4e04e47f728a2dd3e1c4b089d7f846a36409d47fd",
-          "rom": "fdda48a8fdbf38d6d4f694d67e22f6beeb6f9377",
-          "serial": 143,
+          "name": "Elevated 2026 Season Edition v2.2.0-rc.14 (Fixed Fatigue)",
+          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_2026_Season_v2_2_0-rc_14.bps",
+          "size": 1155945,
+          "sha256": "774ce75102a6fe9613a42ab6de3cf718c171517e45fd611cc8d8d245a114b0ac",
+          "rom": "29a41deef9d95a646cb64f281fac54f392065121",
+          "serial": 145,
           "midSeasonFrom": 72
         },
         {
           "content": "elevated",
           "fatigue": "fixed",
-          "name": "Elevated 1994 Season Edition v2.2.0-rc.13 (Fixed Fatigue)",
-          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_1994_Season_v2_2_0-rc_13.bps",
-          "size": 984162,
-          "sha256": "6b84a1cd2b454c1458940e52a97f6bf26d96b62c4f0ed58c95d68915754c283d",
-          "rom": "3b856573dc8adbabbbd4c4dbc5634355266fbdb2",
-          "serial": 134,
+          "name": "Elevated 1994 Season Edition v2.2.0-rc.14 (Fixed Fatigue)",
+          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_1994_Season_v2_2_0-rc_14.bps",
+          "size": 985578,
+          "sha256": "7c3e45c88c44426b5aa816341aab2d9bf81d01a895206c040da8848236df50be",
+          "rom": "b920dbb2911c35223fecd51820de1357ea59f95f",
+          "serial": 136,
           "midSeasonFrom": 73
         }
       ]
