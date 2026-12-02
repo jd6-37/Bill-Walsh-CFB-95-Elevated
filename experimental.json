@@ -42,19 +42,19 @@
   ],
   "releases": [
     {
-      "version": "v2.2.0-rc.9",
-      "name": "Elevated v2.2.0-rc.9",
-      "date": "2026-12-01",
+      "version": "v2.2.0-rc.10",
+      "name": "Elevated v2.2.0-rc.10",
+      "date": "2026-12-02",
       "patches": [
         {
           "content": "elevated-2026",
           "fatigue": "fixed",
-          "name": "Elevated 2026 Season Edition v2.2.0-rc.9 (Fixed Fatigue)",
-          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_2026_Season_v2_2_0-rc_9.bps",
-          "size": 1153628,
-          "sha256": "98f1c6e851a594147a606b553cbde3aeafed25c3efbffef9d2dff1163591d5d2",
-          "rom": "454bc65576554f5d4a3d01ae0e13664dc56f8b00",
-          "serial": 135,
+          "name": "Elevated 2026 Season Edition v2.2.0-rc.10 (Fixed Fatigue)",
+          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_2026_Season_v2_2_0-rc_10.bps",
+          "size": 1153904,
+          "sha256": "ecde4f6f53b7c2e11352d8d740344761e03bd1ed9d09af09f6c3f550ddd62d67",
+          "rom": "f1070ac3f2242ecdd31a790930c43b57f3709ab7",
+          "serial": 137,
           "midSeasonFrom": 72
         }
       ]
