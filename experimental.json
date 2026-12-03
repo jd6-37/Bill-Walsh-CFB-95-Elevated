@@ -42,38 +42,31 @@
   ],
   "releases": [
     {
-      "version": "v2.2.0-rc.19",
-      "name": "Elevated v2.2.0-rc.19",
-      "date": "2026-12-03",
-      "patches": [
-        {
-          "content": "elevated",
-          "fatigue": "fixed",
-          "name": "Elevated 1994 Season Edition v2.2.0-rc.19 (Fixed Fatigue)",
-          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_1994_Season_v2_2_0-rc_19.bps",
-          "size": 991167,
-          "sha256": "5f718a70d1340fe3532d0a4932016daae2626d344f6b8f294fa4c873167e550f",
-          "rom": "7e5588b0554bf5ec9db102d401b51111a6a370cd",
-          "serial": 146,
-          "midSeasonFrom": 73
-        }
-      ]
-    },
-    {
-      "version": "v2.2.0-rc.18",
-      "name": "Elevated v2.2.0-rc.18",
+      "version": "v2.2.0-rc.20",
+      "name": "Elevated v2.2.0-rc.20",
       "date": "2026-12-03",
       "patches": [
         {
           "content": "elevated-2026",
           "fatigue": "fixed",
-          "name": "Elevated 2026 Season Edition v2.2.0-rc.18 (Fixed Fatigue)",
-          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_2026_Season_v2_2_0-rc_18.bps",
-          "size": 1163453,
-          "sha256": "3f09a639112794827b4b8e8dadf052d3921e62eec94241f3ee5797f03b39ba73",
-          "rom": "7c16e8aa5228ac77f1ea9094ef03f017ec005e08",
-          "serial": 151,
+          "name": "Elevated 2026 Season Edition v2.2.0-rc.20 (Fixed Fatigue)",
+          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_2026_Season_v2_2_0-rc_20.bps",
+          "size": 1163489,
+          "sha256": "2b30e3f3897827cc413219c310464d39d57514247d14a508a3b9b776624816c1",
+          "rom": "38934e7d727a328356bac1980c22d713278dbbae",
+          "serial": 153,
           "midSeasonFrom": 72
+        },
+        {
+          "content": "elevated",
+          "fatigue": "fixed",
+          "name": "Elevated 1994 Season Edition v2.2.0-rc.20 (Fixed Fatigue)",
+          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_1994_Season_v2_2_0-rc_20.bps",
+          "size": 991221,
+          "sha256": "6112f81db4b3bd29a5461e58be7c92373a3666c246985bd9d267bb9d2e0ac6e1",
+          "rom": "5c32ce834c4d27609a3f71a3d53baff939d02e77",
+          "serial": 148,
+          "midSeasonFrom": 73
         }
       ]
     }
