@@ -42,30 +42,30 @@
   ],
   "releases": [
     {
-      "version": "v2.2.0-rc.23",
-      "name": "Elevated v2.2.0-rc.23",
+      "version": "v2.2.0-rc.24",
+      "name": "Elevated v2.2.0-rc.24",
       "date": "2026-12-03",
       "patches": [
         {
           "content": "elevated",
           "fatigue": "fixed",
-          "name": "Elevated 1994 Season Edition v2.2.0-rc.23 (Fixed Fatigue)",
-          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_1994_Season_v2_2_0-rc_23.bps",
-          "size": 1004733,
-          "sha256": "6e2359ba2be9d30efe30cac7102900d707e16a4606bcd9bbbe4f7911cffd9eb1",
-          "rom": "e909ebc1cb9e42fe508a4cad24284fd24cff2da3",
-          "serial": 154,
+          "name": "Elevated 1994 Season Edition v2.2.0-rc.24 (Fixed Fatigue)",
+          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_1994_Season_v2_2_0-rc_24.bps",
+          "size": 1004768,
+          "sha256": "33fbaae9bc109e8acde68d23c8b414fa07d7a598c3a3a6ab1e599f322a4398cf",
+          "rom": "1477448e4aad69d4ea8d99ff99903e94c1de4268",
+          "serial": 156,
           "midSeasonFrom": 73
         },
         {
           "content": "elevated-2026",
           "fatigue": "fixed",
-          "name": "Elevated 2026 Season Edition v2.2.0-rc.23 (Fixed Fatigue)",
-          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_2026_Season_v2_2_0-rc_23.bps",
-          "size": 1163588,
-          "sha256": "609390c06235ee32e478a57287f2e73921b114809948b47027c95a742bf724af",
-          "rom": "f2a4fd80a4be5ddd735beb383e72585fe04a03f9",
-          "serial": 157,
+          "name": "Elevated 2026 Season Edition v2.2.0-rc.24 (Fixed Fatigue)",
+          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_2026_Season_v2_2_0-rc_24.bps",
+          "size": 1163569,
+          "sha256": "f195f043d1bb9752d08230bb28281a31418ef0704134d4b8663f3cba73c21cd5",
+          "rom": "e050287945bb7a27a493c7d3fece2389d578b9c2",
+          "serial": 159,
           "midSeasonFrom": 72
         }
       ]
