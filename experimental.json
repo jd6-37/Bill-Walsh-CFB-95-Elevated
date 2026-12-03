@@ -42,37 +42,30 @@
   ],
   "releases": [
     {
-      "version": "v2.2.0-rc.21",
-      "name": "Elevated v2.2.0-rc.21",
+      "version": "v2.2.0-rc.22",
+      "name": "Elevated v2.2.0-rc.22",
       "date": "2026-12-03",
       "patches": [
         {
           "content": "elevated",
           "fatigue": "fixed",
-          "name": "Elevated 1994 Season Edition v2.2.0-rc.21 (Fixed Fatigue)",
-          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_1994_Season_v2_2_0-rc_21.bps",
-          "size": 1004645,
-          "sha256": "474e2b41b7c0a8dcf687d7e45725b404777fae2e90b859835ce7eebf4a6faf9b",
-          "rom": "64c98fcbfc680219722c0b4702f27520c7954b1e",
-          "serial": 150,
+          "name": "Elevated 1994 Season Edition v2.2.0-rc.22 (Fixed Fatigue)",
+          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_1994_Season_v2_2_0-rc_22.bps",
+          "size": 1004724,
+          "sha256": "951ce3b268df062ac9eac05f01030648703f23b1e1f836c191fdfc31834d60e3",
+          "rom": "c6820ee9cd8da761e6464cfc7d909399c56f63c0",
+          "serial": 152,
           "midSeasonFrom": 73
-        }
-      ]
-    },
-    {
-      "version": "v2.2.0-rc.20",
-      "name": "Elevated v2.2.0-rc.20",
-      "date": "2026-12-03",
-      "patches": [
+        },
         {
           "content": "elevated-2026",
           "fatigue": "fixed",
-          "name": "Elevated 2026 Season Edition v2.2.0-rc.20 (Fixed Fatigue)",
-          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_2026_Season_v2_2_0-rc_20.bps",
-          "size": 1163489,
-          "sha256": "2b30e3f3897827cc413219c310464d39d57514247d14a508a3b9b776624816c1",
-          "rom": "38934e7d727a328356bac1980c22d713278dbbae",
-          "serial": 153,
+          "name": "Elevated 2026 Season Edition v2.2.0-rc.22 (Fixed Fatigue)",
+          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_2026_Season_v2_2_0-rc_22.bps",
+          "size": 1163572,
+          "sha256": "a54229ac94672d58a7685844873ce3fc653c2fccad2d2207ed2b25741bb7121b",
+          "rom": "3ccba3761484de2abe75c088a48d05a6f39d2849",
+          "serial": 155,
           "midSeasonFrom": 72
         }
       ]
