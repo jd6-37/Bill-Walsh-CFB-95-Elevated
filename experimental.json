@@ -42,6 +42,24 @@
   ],
   "releases": [
     {
+      "version": "v2.2.0-rc.21",
+      "name": "Elevated v2.2.0-rc.21",
+      "date": "2026-12-03",
+      "patches": [
+        {
+          "content": "elevated",
+          "fatigue": "fixed",
+          "name": "Elevated 1994 Season Edition v2.2.0-rc.21 (Fixed Fatigue)",
+          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_1994_Season_v2_2_0-rc_21.bps",
+          "size": 1004645,
+          "sha256": "474e2b41b7c0a8dcf687d7e45725b404777fae2e90b859835ce7eebf4a6faf9b",
+          "rom": "64c98fcbfc680219722c0b4702f27520c7954b1e",
+          "serial": 150,
+          "midSeasonFrom": 73
+        }
+      ]
+    },
+    {
       "version": "v2.2.0-rc.20",
       "name": "Elevated v2.2.0-rc.20",
       "date": "2026-12-03",
@@ -56,17 +74,6 @@
           "rom": "38934e7d727a328356bac1980c22d713278dbbae",
           "serial": 153,
           "midSeasonFrom": 72
-        },
-        {
-          "content": "elevated",
-          "fatigue": "fixed",
-          "name": "Elevated 1994 Season Edition v2.2.0-rc.20 (Fixed Fatigue)",
-          "file": "patches/experimental/Bill_Walsh_College_Football_95_Elevated_1994_Season_v2_2_0-rc_20.bps",
-          "size": 991221,
-          "sha256": "6112f81db4b3bd29a5461e58be7c92373a3666c246985bd9d267bb9d2e0ac6e1",
-          "rom": "5c32ce834c4d27609a3f71a3d53baff939d02e77",
-          "serial": 148,
-          "midSeasonFrom": 73
         }
       ]
     }
