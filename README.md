@@ -46,11 +46,11 @@ In my opinion, Bill Walsh College Football '95 for the Sega Genesis has the grea
 
 | Patch | What you get |
 |---|---|
-| `Bill_Walsh_College_Football_95_Elevated_1994_Season_v2_1_0.bps` | **Elevated: 1994 Season Edition.** Every feature below except the 2026 rules, with all 107 I-A teams of 1994, their rosters and conferences, and the 19 bowls. Title screen: ELEVATED, 1994 Season Ed. A 4 MB ROM with 32 KB of save RAM (see [Saves](#saves)). Replaces v2.0.0's 36-team `Elevated` patch. |
-| `Bill_Walsh_College_Football_95_Elevated_2026_Season_v2_1_0.bps` | **Elevated: 2026 Season Edition.** Every feature below, with all 138 FBS teams with 2026 rosters and conferences, and the College Football Playoff. Title screen: ELEVATED, 2026 Season Ed. A 4 MB ROM with 32 KB of save RAM (see [Saves](#saves)). |
-| `Bill_Walsh_College_Football_95_Fixed_Fatigue_Fixes_v2_1_0.bps` | The fatigue fix and fixes for the original game's bugs (2-point try kickoff, pitches to fast backs, season sim). No other gameplay changes. Original title screen. |
-| `Bill_Walsh_College_Football_95_Fixed_Fatigue_v2_1_0.bps` | Only the fatigue fix. Original title screen. |
-| `Bill_Walsh_College_Football_95_No_Fatigue_v2_1_0.bps` | Only one change: energy never drops. Original title screen. |
+| `Bill_Walsh_College_Football_95_Elevated_1994_Season_v2_2_0.bps` | **Elevated: 1994 Season Edition.** Every feature below except the 2026 rules, with all 107 I-A teams of 1994, their rosters and conferences, and the 19 bowls. Title screen: ELEVATED, 1994 Season Ed. A 4 MB ROM with 32 KB of save RAM (see [Saves](#saves)). |
+| `Bill_Walsh_College_Football_95_Elevated_2026_Season_v2_2_0.bps` | **Elevated: 2026 Season Edition.** Every feature below, with all 138 FBS teams with 2026 rosters and conferences, and the College Football Playoff. Title screen: ELEVATED, 2026 Season Ed. A 4 MB ROM with 32 KB of save RAM (see [Saves](#saves)). |
+| `Bill_Walsh_College_Football_95_Fixed_Fatigue_Fixes_v2_2_0.bps` | The fatigue fix and fixes for the original game's bugs (2-point try kickoff, pitches to fast backs, season sim, CPU-vs-CPU games ending at halftime, overtime field goals). No other gameplay changes. Original title screen. |
+| `Bill_Walsh_College_Football_95_Fixed_Fatigue_v2_2_0.bps` | Only the fatigue fix. Original title screen. |
+| `Bill_Walsh_College_Football_95_No_Fatigue_v2_2_0.bps` | Only one change: energy never drops. Original title screen. |
 
 The patches are in the [`patches`](patches) folder. Both Elevated editions use Fixed Fatigue. Patches for older versions are attached to their [releases](https://github.com/jd6-37/Bill-Walsh-CFB-95-Elevated/releases).
 
@@ -66,6 +66,8 @@ The original-game fixes below are in the patches as shown in their table. Everyt
 | [Wrong team kicks off after a 2-point try turnover](#2-point-conversion-kickoff) | ✓ | ✓ | |
 | [Pitches land behind fast backs](#pitches-to-fast-backs) | ✓ | ✓ | |
 | [Season sim reads offense and defense backwards](#season-sim) | ✓ | ✓ | |
+| [CPU-vs-CPU games can end at halftime](#cpu-vs-cpu-games-ending-at-halftime) | ✓ | ✓ | |
+| [CPU passes up a game-winning field goal in overtime](#overtime-field-goals) | ✓ | ✓ | |
 
 #### Fatigue
 
@@ -82,6 +84,14 @@ The game aims a pitch where the back will be if he keeps his speed. On the optio
 #### Season sim
 
 When the original game simulated CPU-vs-CPU season games, it read each team's offense and defense ratings backwards, so a great defense scored points and a great offense kept the other team's score down. Fixed in the Elevated editions and Fixed Fatigue + Fixes.
+
+#### CPU-vs-CPU games ending at halftime
+
+In the original game, about 1 CPU-vs-CPU game in 20 skipped past halftime when the half ran out on the play-call screen, and after the halftime menu the game went back to Game Setup. Now it plays the second half. Fixed in the Elevated editions and Fixed Fatigue + Fixes.
+
+#### Overtime field goals
+
+In bowl and playoff overtime the CPU could pass up a game-winning field goal on 4th down. Now it kicks it. Fixed in the Elevated editions and Fixed Fatigue + Fixes.
 
 ### More explosive plays
 
@@ -171,13 +181,14 @@ Play season after season with the **[Dynasty app](https://bw95mod.com/dynasty)**
 
 #### Saves
 
-A season needs 32 KB of save RAM (the original game has 8 KB). It works in RetroArch (Genesis Plus GX) and on a Mega Everdrive Pro. v2.1.0 has a new save layout: **saves from v2.0.0 reset once** (custom audibles go back to the defaults, and a season in progress is lost).
+A season needs 32 KB of save RAM (the original game has 8 KB). It works in RetroArch (Genesis Plus GX) and on a Mega Everdrive Pro. **Saves from v2.1.0 carry over** in v2.2.0: settings, audibles, season stats and a season in progress (it finishes on its v2.1.0 schedule; the FCS / I-AA games come with the next new season). Saves from v2.0.0 reset once (v2.1.0 changed the save layout).
 
 ### Plays
 
 - **67 offensive plays from College Football USA '97**, added as new rows on the existing formation pages, with play art. The CPU calls them too. A few share a name, one to each side, as they do in CF97 (for example two I-FORM HB SWEEPs).
 - **Eight new formations with 100 new plays**, adapted from Madden NFL 97, on two new rows at the start of the formation page: SINGLEBACK, SB 3WR, SB 4WR, PISTOL, 4 WR, EMPTY, TRIPS and SHOTGUN 2RB. The CPU calls them by offense style. To make room, 16 old plays left (PRO FORM's last row, NEAR's 5th row, four each from FAR and I-FORM).
 - **Speed option and option sweeps:** SPEED OPT. in SINGLEBACK, TRIPS, SB 4WR, 4 WR and SHOTGUN 2RB, where the QB runs down the line toward the play side; NEAR's HB TS. SWEEP and FAR's HB TOSS SWP. are options too. C pitches.
+- **Nine more new plays:** FOUR VERTS, PA CROSSERS, MESH POST, DAGGER, DRIVE POST, TEXAS, STICK, HB STRETCH and Y-SAIL. In PRO FORM and TEE the backs are X / Y receivers on pass plays; in TEE the fullback lines up directly behind the QB.
 - **Two new Shotgun plays:**
   - **RPO**: press B within about a second of the snap to pitch to the HB. Otherwise the QB keeps it and rolls out right, and you pass as usual. The CPU pitches half the time.
   - **HB SWING** (replaces HB SHOV.PASS): the HB swings across in front of the QB and up the sideline.
@@ -242,7 +253,11 @@ These need a 6-button gamepad. With a 3-button gamepad the game plays as before.
 
 ### Gameplay
 
-- **Realistic pass hang time:** a tapped deep lob lands in about 3 seconds (was 4), a short pass in about 1. Harder throws are unchanged.
+- **Realistic pass trajectory:** a tapped deep lob lands in about 3 seconds (was 4), a short pass in about 1, and longer passes travel faster, so deep balls get there instead of floating.
+- **Receivers stay on their routes:** after contact a receiver readjusts to stay on his path, and at the end of a route he follows scramble rules (deep routes stop going downfield after about 40 yards, outs and crossers wait at the sideline, hitches and curls hold about 2.5 seconds, then everyone works back toward the quarterback). A CPU-controlled target adjusts to the ball in the air.
+- **AWARENESS and RANGE matter:** a quarterback's accuracy on every throw depends on them, and receivers run cleaner routes with higher AWARENESS.
+- **Tipped passes** fall like a football instead of floating, and **fewer pass interference flags** for a defender playing the ball or making light contact.
+- **Field goals:** a distance curve instead of a hard limit set by the leg rating, and the CPU decides to kick by its kicker's range.
 - **More pass rush:** defenders chasing a QB who still holds the ball behind the line get a little more top speed.
 - **No safety from the QB's own drop-back:** near his own goal line, for the first 1.5 seconds the QB doesn't drop out of the back of the end zone. If he scrambles out of it later, it's still a safety.
 - **Defenders realign twice as fast after a defensive audible**, and CPU man defenders go straight to their man.
@@ -264,6 +279,8 @@ These need a 6-button gamepad. With a 3-button gamepad the game plays as before.
 - **Smarter 4th downs.** The CPU goes for it on 4th and short and more often in your territory, instead of almost always kicking. It still plays it safe late in a half and when leading late.
 - **Reworked CPU defenses.** 3-4, 4-3 and Multiple styles, Dime on 3rd and 11+, and some 4-4 in run situations. Nickel and Dime linebackers are picked by rating, and every team uses the same DT1/DT2 and MLB1/MLB2 roster layout.
 - **The CPU runs VEER** with its Option and Power offense styles. The original game never called VEER plays.
+- **Smarter game management:** the CPU keeps trying to score at the end of the first half, goes for it on 4th down in no man's land, lets the clock run in field-goal range late in a half and saves its timeouts for the kick, and uses its best players (an impact receiver in big moments; run or pass by what its players are better at). CPU quarterbacks throw to the X and Y receivers too.
+- **Smart is the default difficulty** from power-on, in every mode.
 
 ### Quality of life
 
@@ -273,6 +290,7 @@ These need a 6-button gamepad. With a 3-button gamepad the game plays as before.
   <img width="400" height="280" alt="Game Setup with the OFF/DEF ratings and the Difficulty row set to Champion" src="images/game_setup.png" />
 
 - **Instant replays keep the whole play**, however long (the original kept only the last 11-12 seconds).
+- **Auto QB Pass.** Start menu "Auto QB Pass - On / Off": On (the default) is the original game's behavior; with Off, your quarterback holds the ball until you press C.
 - **Pause menu:** Resume Game, then Timeout with how many you have left ("Timeout - 2 left"), then Team Rosters.
 - **New default audibles** for every team in a new save: offense I-Form Trp. Opt. R., I-Form WR Outs, Shotgun Deep Outs; defense 4-4 Jet Blitz, 4-3 Medium Zone, Nickel Full Zone. Set Audibles still changes them.
 - **Menu music off or on.** Press X on a 6-button gamepad on the title screen, Game Setup or the season screens. Fight songs and sound effects still play. The setting is saved, and a music note on screen shows it.
@@ -286,7 +304,7 @@ ELEVATED appears in red under '95, so you can tell the patched game from the ori
 ### Known limitations
 
 - Each added team plays one of the original game's 36 fight songs, so most teams don't play their own.
-- 1994 Season Edition: played regular-season and exhibition games can still end in a tie, as in the original game.
+- 1994 Season Edition: played regular-season and exhibition games can still end in a tie, as they could in 1994.
 - The historic teams play Exhibition games only.
 
 ## Controls
@@ -341,9 +359,9 @@ RZWB-66VG+BD7A-NF66+FS7A-NYY8+AD7A-NY7C+JD7T-NH7C
 
 | Patch | Size | CRC32 | SHA-1 | Genesis header checksum |
 |---|---|---|---|---|
-| Elevated: 1994 Season Edition | 4,194,304 bytes | `BFF60033` | `ed0cf10b17d4293780f31041cce9ad0149daec20` | `F90D` |
-| Elevated: 2026 Season Edition | 4,194,304 bytes | `7E2A9410` | `7b4f9815b3aaf745acd590710f96484924fc7faa` | `6A2A` |
-| Fixed Fatigue + Fixes | 2,097,152 bytes | `D7DA052E` | `c0997d06f32faa96d553862561550e51bbde8cec` | `EA9C` |
+| Elevated: 1994 Season Edition | 4,194,304 bytes | `85134328` | `739498bbaeee00961b881bb80530a81172612004` | `9071` |
+| Elevated: 2026 Season Edition | 4,194,304 bytes | `48C8CF40` | `2bc261b164f7abe62333c05d66a108db214f92f3` | `8375` |
+| Fixed Fatigue + Fixes | 2,097,152 bytes | `B8778C35` | `4d53ce3047650005dbb2fa4916694f5228238822` | `E869` |
 | Fixed Fatigue | 2,097,152 bytes | `FB633059` | `433ee808e77dc4254ac520682bad9e647584ae92` | `76E7` |
 | No Fatigue | 2,097,152 bytes | `46E349F8` | `8ce1c5e64ee7cad54cac5df76470fe1ae994698c` | `B11D` |
 
@@ -351,13 +369,29 @@ Patch files:
 
 | File | Size | SHA-256 |
 |---|---|---|
-| `Bill_Walsh_College_Football_95_Elevated_1994_Season_v2_1_0.bps` | 477,788 bytes | `e7f4ef436d381340c4832c9e4303f69b722479358f58b1ab2bde75f41934c2e2` |
-| `Bill_Walsh_College_Football_95_Elevated_2026_Season_v2_1_0.bps` | 615,586 bytes | `ce6fdef466f3648cef4f30873144a89e405155cc6d718da06cc637fe7a81258f` |
-| `Bill_Walsh_College_Football_95_Fixed_Fatigue_Fixes_v2_1_0.bps` | 632 bytes | `20b0c5d526666bb9a0aa27f8e0ed5468446be6e1b1d2f6d4de697a214904a996` |
-| `Bill_Walsh_College_Football_95_Fixed_Fatigue_v2_1_0.bps` | 331 bytes | `73c28af91eec51b98300e95651a7f7695a675054f3b6dc3e21260dcff8f8249b` |
-| `Bill_Walsh_College_Football_95_No_Fatigue_v2_1_0.bps` | 44 bytes | `9005796a80bf7c397f2039b6386454ef7b37c0570c2dc5bda33282964b452d73` |
+| `Bill_Walsh_College_Football_95_Elevated_1994_Season_v2_2_0.bps` | 1,017,238 bytes | `76d29c09b49af7ad30f5ed7ba533f13d8117389b0ac59fb566fc1b4638fb4da0` |
+| `Bill_Walsh_College_Football_95_Elevated_2026_Season_v2_2_0.bps` | 1,175,761 bytes | `321e8a1d2a2b11918cfdbae734f140b00f31ee9075f78a89d1737b41a11616c1` |
+| `Bill_Walsh_College_Football_95_Fixed_Fatigue_Fixes_v2_2_0.bps` | 708 bytes | `0783057cd85532bd86ef489b82a96ab86cae9a789a7ffcb3ceb510ea7b873a19` |
+| `Bill_Walsh_College_Football_95_Fixed_Fatigue_v2_2_0.bps` | 331 bytes | `73c28af91eec51b98300e95651a7f7695a675054f3b6dc3e21260dcff8f8249b` |
+| `Bill_Walsh_College_Football_95_No_Fatigue_v2_2_0.bps` | 44 bytes | `9005796a80bf7c397f2039b6386454ef7b37c0570c2dc5bda33282964b452d73` |
 
 ## Changelog
+
+### v2.2.0 (2026-12-09)
+- **Passing reworked (both Elevated editions):** improved pass trajectory (longer passes travel faster); receivers now readjust routes after contact to stay on path; receivers follow scramble rules at the end of the route; a CPU-controlled receiver adjusts to the ball in the air; QB accuracy depends on AWARENESS and RANGE on every throw, and receivers run their routes by AWARENESS; tipped passes drop instead of floating; fewer pass interference calls; backs on check-release routes now block before they release; CPU quarterbacks throw to X and Y receivers too.
+- **Position OVRs (QB, WR, OL):** new formulas from our rating tests (AWARENESS and RANGE count more for QBs, AWARENESS for WRs, AWARENESS, SPEED and weight for OL), with small AWARENESS bumps in both editions' rosters so the best players still line up with their real-life ratings.
+- **Kicking:** a new field-goal distance curve (every kicker reaches farther and fades out gradually), and the CPU decides on field goals by its kicker's range.
+- **Smarter CPU:** it keeps trying to score at the end of the first half, goes for it on 4th down in no man's land, manages the clock late in a half, uses its best players (a QB looks to an impact receiver, an offense leans toward the run or the pass, whichever its players are better at).
+- **Plays and controls:** nine new plays (FOUR VERTS, MESH POST, DAGGER, STICK, Y-SAIL and more); PRO and TEE backs as X / Y receivers; TEE's FB now directly behind the QB; a TEE back sent in motion out lines up as a receiver; TRAP ROLLOUT P.'s wheel route; the hot-route menu lists the routes and their buttons; Start menu "Auto QB Pass - On / Off" (On, the base game's behavior, is the default); hold X on run plays to see the skill players' jersey numbers; replays show the plays that were called (first frame only).
+- **Season mode:** Real schedules include the games against FCS / I-AA schools; week numbers from Week 0 everywhere; a loss now takes poll points away (before, a team could move up after losing to a good opponent); CFP 12 (2026) gives the Group of 6 bid to the best-ranked Group of 6 team; Top 25 ranks on Team Schedules, Season Stats and the CFP Bracket.
+- **Setup (every mode):** Smart difficulty by default; Game Setup waits 30 minutes before starting a game on its own.
+- **1994 Season Edition:** overtime as in 1994 (a tied bowl ends tied, as regular season games and bowls did that year; a tied title game plays the SEC's tiebreaker); Walsh Reports for all 71 added teams; Pacific's new wordmark; the bowls can be edited from the Dynasty app.
+- **2026 Season Edition:** new-style (Riddell Speedflex) helmet graphics for all 138 teams (menus and cutscenes), current wordmarks for 101 schools and logos for 72; every FBS team's uniforms researched from game photos, with every alternate and combination worn in 2026 (and some from past seasons).
+- **Look and sound:** marching-band cadences after first downs (different for home and visitor) and on the visitor's 3rd down (with crowd noise until the snap); the touchdown / milestone box shows the player's number in his uniform's colors; a slightly lighter skin tone; historic teams can use their school's alternate uniforms (picked by you); various fixes to end zone colors; registered / trademark marks removed from all logos; menu navigation sounds with the music off.
+- **Base-game fixes:** fixed a bug that could end CPU vs. CPU games at halftime; fixed VEER FL HOOK IN's tight end running a curl instead of the post in the play art; fixed the CPU passing up a game-winning field goal on 4th down in bowl / playoff overtime; added the crimson stripe to Alabama's pants.
+- **Fixes to our own mod:** fixed our 2026 overtime, where the CPU ran its hurry-up offense and spiked the ball; fixed a bug that could freeze the 2nd-half kickoff; fixed a milestone banner repeating after every play; fixed the CPU skipping a late field goal with the clock running; fixed a backup being picked as an impact player.
+- **Fixed Fatigue + Fixes:** fixed the CPU passing up a game-winning field goal on 4th down in bowl / playoff overtime, and fixed a bug that could end CPU vs. CPU games at halftime. The Fixed Fatigue and No Fatigue patches are the same as in v2.1.0.
+- Saves from v2.1.0 carry over, a season in progress included (it keeps its v2.1.0 schedule; the FCS / I-AA games come with the next new season).
 
 ### v2.1.0 (2026-11-19)
 - **1994 Season Edition** (replaces the 36-team Elevated edition): all 107 I-A teams of 1994 with their conferences and rosters (real names for 2,962 of 3,424 players), the real 1994 schedule, the SEC Championship Game, the 19 bowls with their real tie-ins, the real 1994 preseason AP poll, and "1994 Season Ed." on the title screen. 4 MB ROM with 32 KB of save RAM.
@@ -396,7 +430,7 @@ Patch files:
 - Game Genie codes for the fatigue fix (fatigue only).
 
 ### Betas
-The `v5` patches that were here before v1.0 were betas. They play the same as v1.0 but have the original title screen. The betas, release candidates and test builds of v1.1.0, v2.0.0 and v2.1.0 were private.
+The `v5` patches that were here before v1.0 were betas. They play the same as v1.0 but have the original title screen. The betas, release candidates and test builds of v1.1.0, v2.0.0, v2.1.0 and v2.2.0 were private.
 
 ## Technical notes
 

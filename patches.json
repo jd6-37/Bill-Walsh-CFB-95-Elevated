@@ -20,7 +20,7 @@
     {
       "id": "fixes",
       "label": "Fatigue fix and bug fixes",
-      "about": "Only the fatigue fix and fixes for the original game's bugs: the 2-point conversion kickoff, pitches to fast backs and the season sim. No other gameplay changes. Original teams, 1994 rosters and title screen."
+      "about": "Only the fatigue fix and fixes for the original game's bugs: the 2-point conversion kickoff, pitches to fast backs, the season sim, CPU-vs-CPU games ending at halftime and overtime field goals. No other gameplay changes. Original teams, 1994 rosters and title screen."
     },
     {
       "id": "fatigue",
@@ -42,6 +42,58 @@
   ],
   "releases": [
     {
+      "version": "v2.2.0",
+      "name": "Elevated v2.2.0",
+      "date": "2026-12-09",
+      "patches": [
+        {
+          "content": "elevated",
+          "fatigue": "fixed",
+          "name": "Bill Walsh College Football '95 Elevated: 1994 Season Edition v2.2.0",
+          "file": "patches/Bill_Walsh_College_Football_95_Elevated_1994_Season_v2_2_0.bps",
+          "size": 1017238,
+          "sha256": "76d29c09b49af7ad30f5ed7ba533f13d8117389b0ac59fb566fc1b4638fb4da0",
+          "rom": "739498bbaeee00961b881bb80530a81172612004"
+        },
+        {
+          "content": "elevated-2026",
+          "fatigue": "fixed",
+          "name": "Bill Walsh College Football '95 Elevated: 2026 Season Edition v2.2.0",
+          "file": "patches/Bill_Walsh_College_Football_95_Elevated_2026_Season_v2_2_0.bps",
+          "size": 1175761,
+          "sha256": "321e8a1d2a2b11918cfdbae734f140b00f31ee9075f78a89d1737b41a11616c1",
+          "rom": "2bc261b164f7abe62333c05d66a108db214f92f3"
+        },
+        {
+          "content": "fixes",
+          "fatigue": "fixed",
+          "name": "Bill Walsh College Football '95 v2.2.0 (Fixed Fatigue + Fixes)",
+          "file": "patches/Bill_Walsh_College_Football_95_Fixed_Fatigue_Fixes_v2_2_0.bps",
+          "size": 708,
+          "sha256": "0783057cd85532bd86ef489b82a96ab86cae9a789a7ffcb3ceb510ea7b873a19",
+          "rom": "4d53ce3047650005dbb2fa4916694f5228238822"
+        },
+        {
+          "content": "fatigue",
+          "fatigue": "fixed",
+          "name": "Bill Walsh College Football '95 v2.2.0 (Fixed Fatigue)",
+          "file": "patches/Bill_Walsh_College_Football_95_Fixed_Fatigue_v2_2_0.bps",
+          "size": 331,
+          "sha256": "73c28af91eec51b98300e95651a7f7695a675054f3b6dc3e21260dcff8f8249b",
+          "rom": "433ee808e77dc4254ac520682bad9e647584ae92"
+        },
+        {
+          "content": "fatigue",
+          "fatigue": "none",
+          "name": "Bill Walsh College Football '95 v2.2.0 (No Fatigue)",
+          "file": "patches/Bill_Walsh_College_Football_95_No_Fatigue_v2_2_0.bps",
+          "size": 44,
+          "sha256": "9005796a80bf7c397f2039b6386454ef7b37c0570c2dc5bda33282964b452d73",
+          "rom": "8ce1c5e64ee7cad54cac5df76470fe1ae994698c"
+        }
+      ]
+    },
+    {
       "version": "v2.1.0",
       "name": "Elevated v2.1.0",
       "date": "2026-11-19",
@@ -50,45 +102,30 @@
           "content": "elevated",
           "fatigue": "fixed",
           "name": "Bill Walsh College Football '95 Elevated: 1994 Season Edition v2.1.0",
-          "file": "patches/Bill_Walsh_College_Football_95_Elevated_1994_Season_v2_1_0.bps",
-          "size": 477788,
-          "sha256": "e7f4ef436d381340c4832c9e4303f69b722479358f58b1ab2bde75f41934c2e2",
           "rom": "ed0cf10b17d4293780f31041cce9ad0149daec20"
         },
         {
           "content": "elevated-2026",
           "fatigue": "fixed",
           "name": "Bill Walsh College Football '95 Elevated: 2026 Season Edition v2.1.0",
-          "file": "patches/Bill_Walsh_College_Football_95_Elevated_2026_Season_v2_1_0.bps",
-          "size": 615586,
-          "sha256": "ce6fdef466f3648cef4f30873144a89e405155cc6d718da06cc637fe7a81258f",
           "rom": "7b4f9815b3aaf745acd590710f96484924fc7faa"
         },
         {
           "content": "fixes",
           "fatigue": "fixed",
           "name": "Bill Walsh College Football '95 v2.1.0 (Fixed Fatigue + Fixes)",
-          "file": "patches/Bill_Walsh_College_Football_95_Fixed_Fatigue_Fixes_v2_1_0.bps",
-          "size": 632,
-          "sha256": "20b0c5d526666bb9a0aa27f8e0ed5468446be6e1b1d2f6d4de697a214904a996",
           "rom": "c0997d06f32faa96d553862561550e51bbde8cec"
         },
         {
           "content": "fatigue",
           "fatigue": "fixed",
           "name": "Bill Walsh College Football '95 v2.1.0 (Fixed Fatigue)",
-          "file": "patches/Bill_Walsh_College_Football_95_Fixed_Fatigue_v2_1_0.bps",
-          "size": 331,
-          "sha256": "73c28af91eec51b98300e95651a7f7695a675054f3b6dc3e21260dcff8f8249b",
           "rom": "433ee808e77dc4254ac520682bad9e647584ae92"
         },
         {
           "content": "fatigue",
           "fatigue": "none",
           "name": "Bill Walsh College Football '95 v2.1.0 (No Fatigue)",
-          "file": "patches/Bill_Walsh_College_Football_95_No_Fatigue_v2_1_0.bps",
-          "size": 44,
-          "sha256": "9005796a80bf7c397f2039b6386454ef7b37c0570c2dc5bda33282964b452d73",
           "rom": "8ce1c5e64ee7cad54cac5df76470fe1ae994698c"
         }
       ]
