@@ -1,6 +1,6 @@
 # Bill Walsh College Football '95 Elevated
 
-A mod for **Bill Walsh College Football '95** (Sega Genesis / Mega Drive). It keeps everything that made the original fun to play, fixes its bugs, and adds subtle gameplay tweaks, more plays, a smarter CPU, and new controls that put the 6-button gamepad’s X, Y and Z buttons to use for the first time. It comes in two editions: the **1994 Season Edition** with **all 107 Division I-A teams of 1994** and the 19 real bowl games, and the **2026 Season Edition** with **all 138 FBS teams of 2026** and the College Football Playoff. Both have real player names, 32 historic teams and Dynasty support.
+A free mod for **Bill Walsh College Football '95** (Sega Genesis / Mega Drive). It keeps everything that made the original fun to play and fixes its bugs, starting with the fatigue bug. It improves pass trajectory, route running and kicking, and adds new formations and plays, CPU difficulty levels, real conferences and schedules, real bowls or a playoff, and new controls that put the 6-button gamepad's X, Y and Z buttons to use. It comes in two editions: the **1994 Season Edition** with **all 107 Division I-A teams of 1994** and the 19 real bowl games, and the **2026 Season Edition** with **all 138 FBS teams of 2026** and the College Football Playoff. Both have real player names, 32 historic teams and multi-year dynasties with the Dynasty app.
 
 **[Download the latest release here →](https://github.com/jd6-37/Bill-Walsh-CFB-95-Elevated/releases/latest)** (scroll down to the Assets section)
 
@@ -9,16 +9,17 @@ A mod for **Bill Walsh College Football '95** (Sega Genesis / Mega Drive). It ke
 <img width="400" height="280" alt="Title screen, 1994 Season Edition" src="images/title_1994_season.png" /> <img width="400" height="280" alt="Title screen, 2026 Season Edition" src="images/title_2026_season.png" />
 
 - **Fixed fatigue system!** Every player tires from what he does on the field and recovers between plays. In the original game, ball carriers tired extremely quickly and barely recovered during a drive, so after one or two carries your best players were essentially unusable for the rest of the drive unless you called a timeout. This fix is why the mod was started, and on its own it drastically improves the game.
-- **The original game's bugs, fixed:** the wrong team kicking off after a 2-point try turnover, pitches that land behind fast backs, and a season sim that reads offense and defense backwards.
+- **The original game's bugs, fixed:** the wrong team kicking off after a 2-point try turnover, pitches that land behind fast backs, a season sim that reads offense and defense backwards, CPU-vs-CPU games that end at halftime, and a CPU that passes up a game-winning field goal in overtime.
+- **Better passing:** improved pass trajectory, receivers who stay on their routes and follow scramble rules, CPU receivers who adjust to the ball, and accuracy that depends on the quarterback's ratings.
 - **More explosive plays:** ball carriers keep their speed longer on long runs and runs after the catch, so breakaway plays happen more often.
-- **Two Season Editions:** all 107 I-A teams of 1994 with their conferences, the real 1994 schedule, the SEC Championship Game and the 19 bowls; or all 138 FBS teams of 2026 with 2026 rosters and conferences, random or real 2026 schedules, conference title games and a 12-team College Football Playoff (or 24, 4, BCS 2 or none).
+- **Two Season Editions:** all 107 I-A teams of 1994 with their conferences, the real 1994 schedule, the SEC Championship Game and the 19 bowls; or all 138 FBS teams of 2026 with 2026 rosters, conferences, uniforms and helmets, the real 2026 schedule, conference title games and a 12-team College Football Playoff (or 24, 4, BCS 2 or none).
 - **32 historic teams** in both editions, from Alabama '78 to Indiana '25, with their era's art and real rosters (Exhibition).
 - **Real player names, impact players and milestones**, ratings in single points instead of 16 big steps, and **Dynasty support** through the Dynasty app.
-- **More plays and pre-snap control:** 67 plays from College Football USA '97 (the original game has 96 offensive plays), eight new formations with 100 more plays, two all-new plays (RPO and HB SWING), speed options, a Flip Play tile, pre-snap motion, hot routes, flipping plays at the line, and defensive alignment shifts.
-- **6-button gamepad support:** true 5-receiver passing with the X and Y buttons, hot routes, flips and shifts at the line, a truck button, and pre-snap views of the play art, routes, assignments and energy bars. With a 3-button gamepad the game plays as before.
-- **A smarter CPU:** four difficulty levels, more and smarter CPU audibles, more aggressive 4th downs, smarter defenses, and more.
+- **More plays and pre-snap control:** 67 plays from College Football USA '97 (the original game has 96 offensive plays), eight new formations with 100 more plays, an RPO, an HB SWING, speed options, famous plays like FOUR VERTS, MESH POST and DAGGER, a Flip Play tile, pre-snap motion, hot routes, flipping plays at the line, and defensive alignment shifts.
+- **6-button gamepad support:** true 5-receiver passing with the X and Y buttons, hot routes with an on-screen route menu, flips and shifts at the line, a truck button, and pre-snap views of the play art, routes, jersey numbers, assignments and energy bars. With a 3-button gamepad the game plays as before.
+- **A smarter CPU:** four difficulty levels, CPU audibles, smarter 4th downs, clock management and field-goal decisions, and a CPU that uses its best players.
 - **2026 rules** in the 2026 Season Edition: the two-minute timeout, today's clock rules and today's overtime.
-- **Quality-of-life improvements:** alternate uniforms, faster kickoff setups after scores, team OFF/DEF ratings on Game Setup, Team Rosters from Game Setup, whole-play replays, menu music on or off with X, and more.
+- **Quality-of-life improvements:** alternate uniforms, substitutions on the play-call screen, faster kickoff setups after scores, team OFF/DEF ratings on Game Setup, Team Rosters from Game Setup, whole-play replays, marching-band cadences, menu music on or off with X, and more.
 
 This repository contains BPS patches only, no ROM. You need your own copy of the game.
 
@@ -68,18 +69,25 @@ The original-game fixes below are in the patches as shown in their table. Everyt
 | [Season sim reads offense and defense backwards](#season-sim) | ✓ | ✓ | |
 | [CPU-vs-CPU games can end at halftime](#cpu-vs-cpu-games-ending-at-halftime) | ✓ | ✓ | |
 | [CPU passes up a game-winning field goal in overtime](#overtime-field-goals) | ✓ | ✓ | |
+| [VEER FL HOOK IN's tight end runs a curl instead of the post in the play art](#veer-fl-hook-in) | ✓ | | |
 
 #### Fatigue
 
-**Everyone tires, from what he does on the field.** In the original game a running back loses about 27% energy per carry and barely recovers during a drive; only a timeout brings players back. Now every player's energy drops with what he does while the play is live: the distance he runs, the time he's locked in a block, and hits. Everyone recovers a quarter of his fatigue at each snap, and timeouts and halftime still reset everyone to 100%.
+**Everyone tires, from what he does on the field.** In the original game a running back loses about 27% energy per carry and gets back about 4% before the next snap; only a timeout brings players back. In Elevated, every player's energy drops with what he does while the play is live: the distance he runs, the time he's locked in a block, and hits. Everyone recovers a quarter of his fatigue at each snap, and timeouts and halftime still reset everyone to 100%.
+
+| | Original game | Elevated |
+|---|---|---|
+| Who gets tired | Mostly ball carriers | Every player, by what he does |
+| Recovery at each snap | About 4% energy | A quarter of what he lost |
+| After a timeout or halftime | Full energy | Full energy |
 
 #### 2-point conversion kickoff
 
-In the original game, if the defense recovered a fumble on a conversion try, the team that got scored on had to kick off. Now the scoring team kicks off.
+In the original game, if the defense recovered a fumble on a conversion try, the team that got scored on had to kick off. With the fix, the scoring team kicks off.
 
 #### Pitches to fast backs
 
-The game aims a pitch where the back will be if he keeps his speed. On the option the back is held to the QB's pace until the pitch and then speeds up, so a fast back ran past the ball and it landed behind him. Now the pitch is re-aimed in flight at where the back will be when it comes down, with the same flight time and arc. Fast backs are no longer a problem on the option and toss plays.
+The game aims a pitch where the back will be if he keeps his speed. On the option the back is held to the QB's pace until the pitch and then speeds up, so a fast back ran past the ball and it landed behind him. With the fix, the pitch is re-aimed in flight at where the back will be when it comes down, with the same flight time and arc. Fast backs are no longer a problem on the option and toss plays.
 
 #### Season sim
 
@@ -87,11 +95,15 @@ When the original game simulated CPU-vs-CPU season games, it read each team's of
 
 #### CPU-vs-CPU games ending at halftime
 
-In the original game, about 1 CPU-vs-CPU game in 20 skipped past halftime when the half ran out on the play-call screen, and after the halftime menu the game went back to Game Setup. Now it plays the second half. Fixed in the Elevated editions and Fixed Fatigue + Fixes.
+In the original game, about 1 CPU-vs-CPU game in 20 skipped past halftime when the half ran out on the play-call screen, and after the halftime menu the game went back to Game Setup. With the fix, the game goes on to the second half. Fixed in the Elevated editions and Fixed Fatigue + Fixes.
 
 #### Overtime field goals
 
-In bowl and playoff overtime the CPU could pass up a game-winning field goal on 4th down. Now it kicks it. Fixed in the Elevated editions and Fixed Fatigue + Fixes.
+In bowl and playoff overtime the original game's CPU could pass up a game-winning field goal on 4th down. With the fix, it kicks it. Fixed in the Elevated editions and Fixed Fatigue + Fixes.
+
+#### VEER FL HOOK IN
+
+The play-call art shows the tight end running a post, but in the original game he runs a curl. In the Elevated editions he runs the post.
 
 ### More explosive plays
 
@@ -103,18 +115,41 @@ In the original game a ball carrier starts losing speed right away and is down t
 | 75–89% | about 3/4 as fast as the original game |
 | below 75% | same as the original game |
 
+### Passing
+
+<img width="400" height="280" alt="Animation: a 63-yard pass to Miami's #1 Malachi Toney, who adjusts to the ball and catches it in stride" src="images/passing.gif" />
+
+- **Improved pass trajectory:** a pass's speed depends on its distance, so deep balls get there instead of floating. A tapped deep lob lands in about 3 seconds (4 in the original game), a short pass in about 1. The CPU's throws vary a little; yours keep the speed you hold the button for, within a range for the distance.
+- **Receivers stay on their routes.** After contact, a receiver readjusts his route to stay on his path. At the end of a route he follows scramble rules: go routes keep going downfield to about 36-45 yards, then work toward the quarterback's side; outs and crossers run to the sideline, wait about 2 seconds, then work back toward the quarterback (short ones, within about 8 yards of the line, first turn upfield); hitches, curls and comebacks hold for about 2.5 seconds, then work toward the quarterback's side. A route that would run past the back of the end zone turns and runs across it, and a deep route aimed out of bounds (a corner or a fade) is cut short or turned straight upfield at the sideline.
+- **Receivers adjust to the ball.** Once a pass is in the air, the target (when you aren't controlling him) runs to meet it: in stride on a good throw, slowing down or coming back on a short one.
+- **INTEL and RANGE matter.** A quarterback's accuracy on every throw depends on his INTEL (awareness) and RANGE; a receiver's INTEL sets how cleanly he runs his route and how soon he adjusts to the ball.
+- **Tipped passes** are swatted down, pop up, or pop up high, and fall like a football; a ball tipped again is more likely to be knocked down.
+- **Fewer pass interference flags:** a defender playing the ball or making light contact isn't flagged.
+- **More pass rush:** defenders chasing a QB who still holds the ball behind the line get a little more top speed.
+- **No safety from the QB's own drop-back:** near his own goal line, for the first 1.5 seconds the QB doesn't drop out of the back of the end zone. If he scrambles out of it later, it's still a safety.
+- **Auto QB Pass:** the Start menu's "Auto QB Pass - On / Off" (per team, remembered per controller). On (the default) is the original game's behavior, where the CPU takes over your quarterback and runs the play if you don't take control. With Off, your quarterback drops back and holds the ball until you press C.
+
+### Kicking
+
+- **A field-goal distance curve:** the leg rating doesn't set a hard limit. At median accuracy the weakest legs make about 55% from 45 yards, the median kicker about 75% from 45 and 45% from 50, and a 99 about 28% from 60.
+- **Kickoffs:** onside kicks are harder to recover, and a hard hit or dive on a kickoff returner fumbles at most 1 time in 20.
+
 ### 1994 Season Edition with all 107 I-A teams
 
 - **All 107 Division I-A teams of 1994:** the original game's 36 plus 71 more (from College Football USA '97, and Pacific). On Game Setup the teams are in alphabetical order; hold left or right to scroll fast.
 - **1994 conferences:** SEC, Big Ten, Pac-10, Big Eight, SWC, ACC, Big East, WAC, Big West, MAC and the Independents.
-- **1994 rosters:** the original game's rosters for its 36 teams, and rosters for the 71 new teams built from 1994 research (preseason magazines such as Athlon, Lindy's and The Sporting News' 1994 yearbook, StatMuse and sports-reference). Real names for 2,962 of the 3,424 players. Team OFF/DEF ratings come from the rosters.
+- **1994 rosters:** the original game's rosters for its 36 teams, and rosters for the 71 added teams built from 1994 research (preseason magazines such as Athlon, Lindy's and The Sporting News' 1994 yearbook, StatMuse and sports-reference). Real names for 2,962 of the 3,424 players. Team OFF/DEF ratings come from the rosters.
+- **Preseason Walsh Reports** for every team.
 - **The real 1994 preseason AP poll** starts every new season.
+- **1994 rules:** tied games stay tied, as in 1994. A tied SEC Championship Game plays the tiebreaker the SEC used from 1992: each team gets a possession from the opponent's 25 until one leads after both have had the ball.
 
 ### 2026 Season Edition with all 138 FBS teams
 
-<img width="800" alt="All 138 FBS teams: the 28 with new helmets, logos, wordmarks and uniforms, plus all 110 teams from College Football USA '97" src="images/new_teams_2026.png" />
+<img width="800" alt="The 28 FBS teams whose logos, wordmarks and helmets were made for this mod, each with its logo, Speedflex-style helmet and wordmark, plus all 110 teams from College Football USA '97" src="images/new_teams_2026.png" />
 
-- **All 138 FBS teams of 2026:** the 110 teams from College Football USA '97, and 28 more with new helmets, logos, wordmarks and uniforms made for this mod (above). On Game Setup the teams are in alphabetical order; hold left or right to scroll fast.
+- **All 138 FBS teams of 2026:** the 110 teams from College Football USA '97, and 28 more whose logos, wordmarks, helmets and uniforms were made for this mod (above). On Game Setup the teams are in alphabetical order; hold left or right to scroll fast.
+- **Modern helmets, logos and wordmarks:** the menus and cutscenes show Speedflex-style helmets for all 138 teams, with current logos and wordmarks.
+- **2026 uniforms:** every team wears what it wore in 2026, researched from game photos team by team, with every alternate and combination it wore that season and some from past seasons (see [Look and sound](#look-and-sound)).
 - **2026 conferences:** SEC (16 teams), Big Ten (18), ACC (17), Big 12 (16), American (14), Sun Belt (14), MAC (13), Mountain West (10), Conference USA (10), Pac-12 (8) and the Independents (Notre Dame, UConn).
 
   <img width="400" height="280" alt="Rankings: SEC standings after a simulated season" src="images/conferences_2026.png" />
@@ -129,29 +164,31 @@ In the original game a ball carrier starts losing speed right away and is down t
 
 - **Two-minute timeout:** at 2:00 of the 2nd and 4th quarters the game stops (at once when the teams are at the line, after the play otherwise): "TWO-MINUTE TIMEOUT!", both teams go back to the play-call screen, the play clock starts over, and players get some energy back. No team's timeout is charged.
 - **The clock keeps running** after first downs and after a runner goes out of bounds (until the teams line up), except in the last 2:00 of a half. A team can't call two timeouts in a row before a snap. The game clock runs about 4% slower, so games keep about as many plays.
-- **Overtime as today:** every tied game goes to overtime. Each team gets a possession from the opponent's 25; from the 2nd overtime a touchdown must be followed by a two-point try, and from the 3rd the teams alternate two-point tries.
+- **Overtime as today:** every tied game goes to overtime. Each team gets a possession from the opponent's 25; from the 2nd overtime a touchdown must be followed by a two-point try, and from the 3rd the teams alternate two-point tries. The CPU plays it as overtime: no hurry-up offense or spikes, and on 4th down it goes for it when a field goal can't keep it alive.
 
 ### Season mode
 
 - **Game Setup**, Play Mode *New Season*:
-  - **Schedule:** *Random* (each conference's games plus random non-conference games, dealt again every season: 11 weeks in 1994, 12 in 2026) or the real schedule (*Real 1994*: Week 0 to Week 13; *Real 2026* from Week 0). Games against I-AA / FCS teams become byes.
+  - **Schedule:** the real schedule (*Real 1994* or *Real 2026*, the default), with each team's games against I-AA or FCS schools, or *Random* (each conference's games plus random non-conference games, dealt again every season: 11 weeks in 1994, 12 in 2026). Every season starts in Week 0.
   - **Postseason:** 1994: *Bowls* (default) or *None*. 2026: *CFP 12* (default), *CFP 24*, *CFP 4*, *BCS 2* or *None*.
 
-  <img width="400" height="280" alt="Game Setup for a new season: Schedule and Postseason rows" src="images/season_setup_2026.png" />
+  <img width="400" height="280" alt="Game Setup for a new season: the Schedule, Postseason and Difficulty rows" src="images/season_setup_2026.png" />
 
-- **1994 bowls:** the 19 bowls of the 1994 season with their real tie-ins: the Rose (Big Ten and Pac-10 champions), the Bowl Coalition's Orange, Sugar, Cotton and Fiesta, and conference slots for the rest; a team needs 6 wins. Each bowl's name shows on the Week Schedule. No team finishes the season ranked above the team that beat it in its bowl.
+- **I-AA and FCS opponents:** real schedules include each team's games against I-AA (1994) or FCS (2026) schools, under the schools' own names where possible ("Howard (FCS)"), with a shared logo and helmet in their own colors. They are clearly weaker than any season team and can't be picked in any mode.
+- **1994 bowls:** the 19 bowls of the 1994 season with their real tie-ins: the Rose (Big Ten and Pac-10 champions), the Bowl Coalition's Orange, Sugar, Cotton and Fiesta, and conference slots for the rest; a team needs 6 wins. Each bowl's name shows on the Week Schedule. No team finishes the season ranked above the team that beat it in its bowl. The Dynasty app can edit the bowls.
 - **Conference title games:** 1994 has the SEC Championship Game (East vs West), as in 1994. In 2026 every conference except the Independents has one (every Postseason setting except None): the top two by conference record (then overall record, then rank) meet at the first team's home. Title games count like regular-season games in the rankings.
 - **2026 playoff formats:**
 
   | Postseason | Field |
   |---|---|
-  | CFP 12 | The 2026 rules: the ACC, Big Ten, Big 12 and SEC champions, the best-ranked champion of the other conferences, Notre Dame if it's in the top 12, and the highest-ranked other teams. Seeded by rank; seeds 1-4 get a bye, first-round games are at the higher seed. |
+  | CFP 12 | The 2026 rules: the ACC, Big Ten, Big 12 and SEC champions, the best-ranked Group of 6 team, Notre Dame if it's in the top 12, and the highest-ranked other teams. Seeded by rank; seeds 1-4 get a bye, first-round games are at the higher seed. |
   | CFP 24 | The four champions above, the best-ranked champion of the other conferences, and 19 more teams by rank. |
   | CFP 4 | The top 4 in the rankings: semifinals 1 vs 4 and 2 vs 3, then the final. |
   | BCS 2 | The top 2 in the rankings meet in the BCS National Championship. |
   | None | Regular season only. |
 
   In the final rankings, no playoff loser stays ahead of the team that beat it.
+- **The poll:** a win earns points and a loss takes points away, with strength of schedule counted (in the original game a loss to a good team could still move a team up). Teams with 4 or 5 losses stay out of the top 10.
 - **Season screens** (Start on the Week Schedule):
   - **Week Schedule:** one week at a time. *Play Week* simulates every CPU game of the week.
   - **Team Schedules:** any team's schedule, results and OFF/DEF ratings. C sets all of its games to HOLD (you play them) or CPU and makes it one of your teams, so its postseason games start on HOLD.
@@ -159,10 +196,10 @@ In the original game a ball carrier starts losing speed right away and is down t
   - **CFP Bracket** (2026), during the playoff.
   - **Season Stats, Team Stats and Team Rosters** over every team.
 
-  <img width="400" height="280" alt="Week Schedule: CFP First Round" src="images/week_schedule_2026.png" /> <img width="400" height="280" alt="Rankings: Top 25" src="images/rankings_2026.png" />
-  <img width="400" height="280" alt="Team Schedules: a season's results with OFF and DEF ratings" src="images/team_schedule_2026.png" /> <img width="400" height="280" alt="CFP Bracket: 12 teams, seeds 1-4 with a bye" src="images/cfp_bracket_2026.png" />
+  <img width="400" height="280" alt="Week Schedule: CFP First Round, with each team's rank" src="images/week_schedule_2026.png" /> <img width="400" height="280" alt="Rankings: Top 25" src="images/rankings_2026.png" />
+  <img width="400" height="280" alt="Team Schedules: Indiana's season with results, ranks, an FCS opponent and the OFF and DEF ratings" src="images/team_schedule_2026.png" /> <img width="400" height="280" alt="CFP Bracket: 12 teams with their ranks, seeds 1-4 with a bye" src="images/cfp_bracket_2026.png" />
 
-- **Top 25 ranks in games:** "#5 Georgia" in the score box and the timeout box (a short name when it's too wide, e.g. "#22 FSU"), "#5" under the team on the controller select screen, and Walsh's welcome names the ranked team.
+- **Top 25 ranks everywhere:** "#5 Georgia" in the score box and the timeout box (a short name when it's too wide, e.g. "#22 FSU"), on Team Schedules, Season Stats, the Week Schedule and the CFP Bracket, "#5" under the team on the controller select screen, and Walsh's welcome names the ranked team.
 - **Realistic simulated games:** CPU-vs-CPU games score like real seasons (about 25-27 points a team; a team far ahead stops piling on, some drives end in field goals), favorites win about as often as in real seasons, and home teams win about 58%.
 - If one of your teams wins the national title, the end-of-season celebration plays.
 
@@ -172,65 +209,74 @@ Both editions have 32 historic teams for Exhibition games: 18 from the original 
 
 Alabama '78, Alabama '09, Auburn '83, Boston Col. '84, BYU '84, Clemson '81, Clemson '18, Colorado '90, Florida '08, FSU '87, FSU '93, FSU '99, Georgia '80, Georgia Tech '90, Indiana '25, LSU '19, Miami '87, Miami '01, Michigan '85, Nebraska '83, Nebraska '95, Notre Dame '88, Ohio State '14, Oklahoma '85, Penn State '86, Pitt '80, Tennessee '85, Texas '05, UCLA '88, USC '79, USC '04, Washington '91.
 
-- Each team has its era's logo, helmet, wordmark, uniforms and end zones, a real roster with names and classes, hand-picked impact players for 13 of them, and a Walsh Report looking back on its season.
+<img width="400" height="280" alt="Game Setup with LSU '19 as the home team against Indiana '25" src="images/historic_setup.png" />
+
+- Each team has its era's logo, helmet, wordmark, uniforms and end zones, a real roster with names and classes, hand-picked impact players for 13 of them, and a Walsh Report looking back on its season. They can also wear their school's alternate uniforms.
 - The 1993 game's teams keep its ratings, converted to each edition's scale; the greatest stars can rate above today's best players.
 
 ### Dynasty
 
-Play season after season with the **[Dynasty app](https://bw95mod.com/dynasty)** on [bw95mod.com](https://bw95mod.com): it reads your save and ROM after a season, runs the offseason (graduation, recruiting, the transfer portal in 2026, progression) and writes a new season ROM. Season mode then plays the app's rosters, names, ratings, schedule, preseason poll and impact players, while Exhibition keeps the built-in rosters. A ROM without dynasty data plays as before. Both editions.
+Play season after season with the **[Dynasty app](https://bw95mod.com/dynasty)** on [bw95mod.com](https://bw95mod.com): it reads your save and ROM after a season, runs the offseason (graduation, recruiting, the transfer portal in 2026, progression, the coaching carousel with real head coaches) and writes a new season ROM. Season mode then plays the app's rosters, names, ratings, schedule, preseason poll and impact players, while Exhibition keeps the built-in rosters. Team Rosters shows redshirt classes (R-FR to R-SR) for players the app redshirts. A ROM without dynasty data plays as before. Both editions.
 
 #### Saves
 
-A season needs 32 KB of save RAM (the original game has 8 KB). It works in RetroArch (Genesis Plus GX) and on a Mega Everdrive Pro. **Saves from v2.1.0 carry over** in v2.2.0: settings, audibles, season stats and a season in progress (it finishes on its v2.1.0 schedule; the FCS / I-AA games come with the next new season). Saves from v2.0.0 reset once (v2.1.0 changed the save layout).
+A season needs 32 KB of save RAM (the original game has 8 KB). It works in RetroArch (Genesis Plus GX) and on a Mega Everdrive Pro. For saves from older versions of the mod, see the [changelog](#changelog).
 
 ### Plays
 
 - **67 offensive plays from College Football USA '97**, added as new rows on the existing formation pages, with play art. The CPU calls them too. A few share a name, one to each side, as they do in CF97 (for example two I-FORM HB SWEEPs).
 - **Eight new formations with 100 new plays**, adapted from Madden NFL 97, on two new rows at the start of the formation page: SINGLEBACK, SB 3WR, SB 4WR, PISTOL, 4 WR, EMPTY, TRIPS and SHOTGUN 2RB. The CPU calls them by offense style. To make room, 16 old plays left (PRO FORM's last row, NEAR's 5th row, four each from FAR and I-FORM).
+- **Famous plays:** FOUR VERTS, PA CROSSERS, MESH POST, DAGGER, DRIVE POST, TEXAS, STICK, HB STRETCH and Y-SAIL. The CPU calls them too.
 - **Speed option and option sweeps:** SPEED OPT. in SINGLEBACK, TRIPS, SB 4WR, 4 WR and SHOTGUN 2RB, where the QB runs down the line toward the play side; NEAR's HB TS. SWEEP and FAR's HB TOSS SWP. are options too. C pitches.
-- **Nine more new plays:** FOUR VERTS, PA CROSSERS, MESH POST, DAGGER, DRIVE POST, TEXAS, STICK, HB STRETCH and Y-SAIL. In PRO FORM and TEE the backs are X / Y receivers on pass plays; in TEE the fullback lines up directly behind the QB.
-- **Two new Shotgun plays:**
+- **Two Shotgun plays made for this mod:**
   - **RPO**: press B within about a second of the snap to pitch to the HB. Otherwise the QB keeps it and rolls out right, and you pass as usual. The CPU pitches half the time.
-  - **HB SWING** (replaces HB SHOV.PASS): the HB swings across in front of the QB and up the sideline.
+  - **HB SWING** (in place of HB SHOV.PASS): the HB swings across in front of the QB and up the sideline.
 
   <img width="400" height="280" alt="Shotgun plays page with HB SWING and RPO" src="images/rpo_hb_swing.png" />
 
-- **Flip Play.** A FLIP PLAY tile replaces Instant Replay on the play-call screen (X on a 6-button gamepad does the same). It mirrors the formation, every assignment and the play diagrams; the offensive line stays on its side.
+- **PRO FORM and TEE:** the backs are X / Y receivers on the pass plays. In TEE the fullback lines up directly behind the QB, as in the classic T, and a back sent in motion out lines up as a receiver. On TRAP ROLLOUT P. the motion man runs a wheel route as the X receiver. Fullbacks in the classic formations line up in a 3-point stance.
+- **Flip Play.** A FLIP PLAY tile on the play-call screen (X on a 6-button gamepad does the same) mirrors the formation, every assignment and the play diagrams; the offensive line stays on its side.
 
   <img width="400" height="280" alt="Play-call screen with FLIP PLAY on and the formations mirrored" src="images/flip_play.png" />
 
 - **Pre-snap motion.** Send a back or receiver in motion before the snap: toward the middle he crosses the formation, toward the sideline he takes a short motion, and you can bring him back. A back runs straight up first, then over. You can send more than one man in motion on a play. Your selected defender follows him until you move the defender yourself, and CPU defenders in man coverage go with him.
 
-  <img width="400" height="280" alt="Animation: a slot receiver goes in motion across the formation and his defender follows" src="images/motion.gif" />
+  <img width="400" height="280" alt="Animation: a receiver goes in motion across the formation and stops beside the receiver on the other side" src="images/motion.gif" />
 
 - **Line motion.** The end man on the line (a tight end or split end) can go in motion too, when a receiver off the line on his side can step up: he leaves the line and the receiver steps up to take his place.
-- **Swap tiles on the play-call screen:** SWAP HBS (offense) and SWAP MLBS (defense) replace Time Out (still on the pause menu) and put the backup halfback or middle linebacker in, with his own ratings, energy and stats, until you swap back (Z does the same); SWAP WR1/2 replaces Team Rosters on offense and trades the split end and flanker for the whole game. Swaps are yellow while on. CPU teams rotate their halfbacks and middle linebackers by energy.
+- **Substitutions and swap tiles on the play-call screen:** SWAP HBS (offense) and SWAP MLBS (defense) put the backup halfback or middle linebacker in, with his own ratings, energy and stats, until you swap back or the half ends (Z does the same); SWAP WR1/2 trades the split end and flanker for the whole game. Swaps are yellow while on. Time Out is on the pause menu. CPU teams rotate their halfbacks and middle linebackers by energy.
+
+  <img width="400" height="280" alt="Animation: on the play-call screen, Z on SWAP HBS puts the second halfback in, and Z again brings the starter back" src="images/swap.gif" />
 
 ### 6-button gamepad
 
 These need a 6-button gamepad. With a 3-button gamepad the game plays as before.
 
-- **5-receiver XY passing.** X and Y throw to the 4th and 5th receivers, with their own icons. A/B/C work as before.
+- **5-receiver XY passing.** X and Y throw to the 4th and 5th receivers, with their own icons. A/B/C work as before. CPU quarterbacks throw to all five too.
 
   <img width="400" height="280" alt="Pass play with the A, B, C, X and Y receiver icons" src="images/xy_passing.png" />
 
-- **Hot routes.** Before the snap on a pass play, press Y, pick a receiver (A, B, C, X or Y), then a route with the D-pad: for receivers and tight ends Up = streak, Outside = out, Inside = slant, Down = curl, Y = drag; for backs Up = wheel, Outside = swing, Inside = angle, Down = check-release, Y = screen; C = block. The same route again goes back to the called one, and Z cancels.
+- **Hot routes.** Before the snap on a pass play, press Y, then the receiver's button (A, B, C, X or Y): a menu lists each route with its button. For receivers and tight ends Up = streak (fade inside 12 yards), Outside = out, Inside = slant, Down = curl, Y = drag; for backs in the backfield Up = wheel, Outside = swing, Inside = angle, Down = check-release, Y = screen; C = block. A back in motion out wide gets the receiver routes, and a back directly behind the QB checks or wheels away from the strong side. A back on a check-release route blocks a rusher for about a second, then runs his route. The same route again goes back to the called one, and Z cancels.
+
+  <img width="400" height="280" alt="Animation: the hot route menu lists each route with its button, then the play art shows the receivers' buttons, numbers and routes" src="images/hot_routes.gif" />
+
 - **Flip at the line.** Open the audible menu with A, then press X: the play flips and the players run to their mirrored spots. A CPU defense usually flips with you (see [CPU and difficulty](#cpu-and-difficulty)).
 
   <img width="400" height="280" alt="Animation: the offense flips at the line and the CPU defense realigns to match" src="images/flip_defense.gif" />
 
 - **Defensive shifts.** Before the snap, tap X, Z or Y to pick the line, the linebackers or the safeties (Shift Line, Shift LBs, Shift Safeties shows at the top right). Then left or right shifts the group a step that way (up to 2), down and up pinch or spread the line and linebackers or move the safeties up or back, and the same button again puts them back where the call lines them up. The players sidestep into place, facing the line.
 
-  <img width="400" height="280" alt="Animation: the defensive line shifting before the snap" src="images/defense_shifts.gif" />
+  <img width="400" height="280" alt="Animation: the defensive line and linebackers shifting before the snap" src="images/defense_shifts.gif" />
 
 - **Flip your defense.** On defense, A then X mirrors your alignment and assignments; again to flip back.
 - **SET FORM.** Y on the play-call screen goes back to the formations, on offense and defense.
 - **Truck.** Hold Y as the ball carrier to truck, over and over while you hold it. B works as before (tap to truck, hold to spin).
 - **Pre-snap info**, while you hold the button before the snap:
-  - **X on offense:** the called play's art, an icon with the jersey number over each receiver, and a route icon over each one.
+  - **X on a pass play:** the called play's art, an icon with the jersey number over each receiver, and a route icon over each one.
 
     <img width="400" height="280" alt="Hold X on offense: the play art and the receiver icons with jersey numbers" src="images/presnap_offense.png" />
 
+  - **X on a run play:** the play art and the jersey numbers of the backs, receivers and tight end.
   - **X on defense:** the defensive call's art, and a marker over each defender: R (rush), Z (zone), M (man) or S (spy).
 
     <img width="400" height="280" alt="Hold X on defense: the defensive call's art and the R, Z, M and S markers" src="images/presnap_defense.png" />
@@ -240,32 +286,33 @@ These need a 6-button gamepad. With a 3-button gamepad the game plays as before.
     <img width="400" height="280" alt="Z: energy bars over every player" src="images/presnap_energy.png" />
 
 - **Team Rosters from Game Setup.** Z shows the highlighted team's roster; left and right step through every team, C switches between names and ratings, and when you close it the highlighted Home or Visitor row takes the team you're on.
-- **Alternate uniforms.** On the controller select screen, Y under a team opens a picker for its helmet, jersey and pants (Up/Down = piece, Left/Right = option, Y = done). Many teams have real alternates; the visitor wears the opposite jersey type. CPU teams wear their primary uniform unless you change it.
+- **Alternate uniforms.** On the controller select screen, Y under a team opens a picker for its helmet, jersey and pants (see [Look and sound](#look-and-sound)).
 - **Back to Game Setup.** Z (or B on a 3-button gamepad) on the controller select screen goes back to Game Setup with the teams and settings kept, in Exhibition and Season.
 
 ### Players and ratings
 
 - **Player names:** on Team Rosters press C to switch between ratings and names with classes ("SO Malachi Toney"). The play recaps name the players: "Pass to #14 Micah Gilbert", "for 12 yards", "Tackle by #9 Chris Jones".
-- **Impact players:** three per team, picked from the ratings and spread across positions (in Dynasty seasons the Dynasty app picks them). They're marked on the field and with a yellow dot on Team Rosters. Good plays put them "in the zone" (and bad ones can knock them out): while in it they get rating boosts, receivers drop fewer passes, a back or QB breaks the first tackler more often, and defenders tackle and intercept more.
-- **Milestones:** a banner with the player's position, number, name and the team's helmet when he reaches a mark in a game (100/200/300 rushing yards, 3/4/6 passing TDs, 5/10/15 catches, 50+ yard plays …) or, in Season mode, in the season (1,000-yard rusher, 3,000-yard passer, 100 catches …).
-- **Finer ratings:** every rating works in single points instead of the original game's 16 big steps, so players inside the same old step now differ. Team Rosters shows CFB-style 0-99 numbers and exact weights, the same scale in both editions.
+
+  <img width="400" height="280" alt="Team Rosters, names view, for 1994 Florida State: each player's number, position, class and name" src="images/names_1994.png" />
+
+- **Finer ratings:** the original game rates players in 16 big steps, so a player's speed jumps from 90 to 96 with nothing between. Elevated rates them in single points, and Team Rosters shows them from 0 to 99, the same scale in both editions, with exact weights. Players one or two points apart play differently.
+
+  <img width="400" height="280" alt="Team Rosters for Indiana: the quarterback, backs and receivers with ratings from 0 to 99" src="images/fine_ratings.png" />
+
+- **Position OVRs** (shown on the website's rosters and in the apps) weigh what matters in this game: a quarterback's INTEL and RANGE, a receiver's INTEL, an offensive lineman's INTEL, SPEED and weight.
+- **Impact players:** three per team, its best starters by position group, picked from the ratings (in Dynasty seasons the Dynasty app picks them). They're marked on the field and with a yellow dot on Team Rosters. Good plays put them "in the zone" (and bad ones can knock them out): while in it they get rating boosts, receivers drop fewer passes, a back or QB breaks the first tackler more often, and defenders tackle and intercept more.
+
+  <img width="400" height="280" alt="Ole Miss on Team Rosters, names view: QB Trinidad Chambliss and HB1 Kewan Lacy have a yellow dot" src="images/impact_roster.png" />
+
+- **Milestones:** a banner with the player's position, number and name when he reaches a mark in a game (100/200/300 rushing yards, 3/4/6 passing TDs, 5/10/15 catches, 50+ yard plays …) or, in Season mode, in the season (1,000-yard rusher, 3,000-yard passer, 100 catches …). The touchdown or milestone box shows the player's jersey number in his uniform's colors.
+
+  <img width="400" height="280" alt="Animation: a 63-yard touchdown pass, then the recap &quot;Pass to #1 Malachi Toney for 63 yards&quot; and a &quot;50+ Yard Catch&quot; milestone banner" src="images/recap.gif" />
+
 - **Position labels:** cornerbacks are CB1-CB4 (CB1 and CB2 the starters) and the 3rd and 4th receivers WR3 and WR4.
-
-### Gameplay
-
-- **Realistic pass trajectory:** a tapped deep lob lands in about 3 seconds (was 4), a short pass in about 1, and longer passes travel faster, so deep balls get there instead of floating.
-- **Receivers stay on their routes:** after contact a receiver readjusts to stay on his path, and at the end of a route he follows scramble rules (deep routes stop going downfield after about 40 yards, outs and crossers wait at the sideline, hitches and curls hold about 2.5 seconds, then everyone works back toward the quarterback). A CPU-controlled target adjusts to the ball in the air.
-- **AWARENESS and RANGE matter:** a quarterback's accuracy on every throw depends on them, and receivers run cleaner routes with higher AWARENESS.
-- **Tipped passes** fall like a football instead of floating, and **fewer pass interference flags** for a defender playing the ball or making light contact.
-- **Field goals:** a distance curve instead of a hard limit set by the leg rating, and the CPU decides to kick by its kicker's range.
-- **More pass rush:** defenders chasing a QB who still holds the ball behind the line get a little more top speed.
-- **No safety from the QB's own drop-back:** near his own goal line, for the first 1.5 seconds the QB doesn't drop out of the back of the end zone. If he scrambles out of it later, it's still a safety.
-- **Defenders realign twice as fast after a defensive audible**, and CPU man defenders go straight to their man.
-- **Kickoffs:** onside kicks are harder to recover, and a hard hit or dive on a kickoff returner fumbles at most 1 time in 20.
 
 ### CPU and difficulty
 
-- **Difficulty row on Game Setup:**
+- **Difficulty row on Game Setup** (Smart is the default in every mode):
 
   | Level | CPU |
   |---|---|
@@ -274,28 +321,38 @@ These need a 6-button gamepad. With a 3-button gamepad the game plays as before.
   | Elite | Smart, plus +1 to the CPU team's ratings. |
   | Champion | Smart play calling with sharper adjustments and more audibles, +2 to the CPU team's ratings (speed +1), faster-reacting defenders, and a CPU team that tires at half the rate. |
 
+  <img width="400" height="280" alt="Game Setup with the OFF/DEF ratings and the Difficulty row set to Champion" src="images/game_setup.png" />
+
 - **Audibles that are harder to read** (Smart and up). Against your Nickel or Dime the CPU offense usually audibles to a run, but sometimes to another pass; against your 4-4 or Goal Line it's the other way around. Now and then it also checks into another play of the same kind elsewhere on the field. Champion audibles more often.
-- **The defense answers your flip.** When you flip a play, with the FLIP PLAY tile or at the line, a CPU defense mirrors its alignment 9 times in 10, and its assignments follow: zones and rush lanes switch sides, and man defenders pick up the player who now has their man's role. It's set again in about a second.
-- **Smarter 4th downs.** The CPU goes for it on 4th and short and more often in your territory, instead of almost always kicking. It still plays it safe late in a half and when leading late.
+- **The defense answers your flip.** When you flip a play, with the FLIP PLAY tile or at the line, a CPU defense mirrors its alignment 9 times in 10, and its assignments follow: zones and rush lanes switch sides, and man defenders pick up the player who has their man's role. It's set again in about a second.
+- **Smarter 4th downs.** The CPU goes for it on 4th and short and more often in your territory, and on 4th and short to medium outside its field-goal range in no man's land. It still plays it safe late in a half and when leading late.
+- **Clock management.** The CPU keeps trying to score at the end of the first half (passes and timeouts instead of running out the clock). In field-goal range late in a half it lets the clock run, saves its timeouts for the kick, and kicks on 4th down even with the clock running.
+- **Field goals by its kicker's range:** about 45 yards for the weakest legs, 49 for the median, 56-57 for a 99; a bit farther on the last play of a half.
+- **The CPU uses its best players:** its quarterback looks to an impact receiver more in big moments, and every CPU offense leans toward the run or the pass by how its halfback compares with its passing game.
 - **Reworked CPU defenses.** 3-4, 4-3 and Multiple styles, Dime on 3rd and 11+, and some 4-4 in run situations. Nickel and Dime linebackers are picked by rating, and every team uses the same DT1/DT2 and MLB1/MLB2 roster layout.
 - **The CPU runs VEER** with its Option and Power offense styles. The original game never called VEER plays.
-- **Smarter game management:** the CPU keeps trying to score at the end of the first half, goes for it on 4th down in no man's land, lets the clock run in field-goal range late in a half and saves its timeouts for the kick, and uses its best players (an impact receiver in big moments; run or pass by what its players are better at). CPU quarterbacks throw to the X and Y receivers too.
-- **Smart is the default difficulty** from power-on, in every mode.
+
+### Look and sound
+
+- **Alternate uniforms.** On the controller select screen, Y under a team opens a picker for its helmet, jersey and pants (Up/Down = piece, Left/Right = option, Y = done); the player beside the menu changes as you go. 2026 teams have every alternate and combination they wore that season; 1994 teams have fewer, as in real life; historic teams can wear their school's alternates. The visitor wears the opposite jersey type. CPU teams wear their primary uniform unless you change it.
+
+  <img width="400" height="280" alt="Animation: the controller select screen with Miami's uniform menu open; the helmet, jersey and pants change on the player beside it" src="images/uniforms.gif" />
+
+- **Marching-band cadences:** after a first down a band plays a cadence, one for the home team and another for the visitor. On the visitor's 3rd down, and on 4th down when he goes for it, a darker cadence plays and the crowd stays loud until the snap.
+- **Menu music off or on.** Press X on a 6-button gamepad on the title screen, Game Setup or the season screens. Fight songs and sound effects still play. The setting is saved, a music note on screen shows it, and with the music off the menus play a short sound on each cursor move and selection.
+- **Skin tone:** players have a neutral skin tone in place of the original game's single dark one.
+- **End zones** in each team's colors, and no registered or trademark marks on any logo.
+- **Jersey numbers** under the players and in the recaps show single digits without a leading zero.
 
 ### Quality of life
 
 - **Faster kickoff setup.** After a score the players run to their kickoff spots much faster: about 5 seconds to the kick instead of 13.
 - **Team OFF/DEF ratings on Game Setup**, under each team's logo, as modern-style overall ratings (OVR), from each team's roster.
-
-  <img width="400" height="280" alt="Game Setup with the OFF/DEF ratings and the Difficulty row set to Champion" src="images/game_setup.png" />
-
-- **Instant replays keep the whole play**, however long (the original kept only the last 11-12 seconds).
-- **Auto QB Pass.** Start menu "Auto QB Pass - On / Off": On (the default) is the original game's behavior; with Off, your quarterback holds the ball until you press C.
+- **Instant replays keep the whole play**, however long (the original kept only the last 11-12 seconds), and the replay's first frame shows both teams' called plays.
 - **Pause menu:** Resume Game, then Timeout with how many you have left ("Timeout - 2 left"), then Team Rosters.
-- **New default audibles** for every team in a new save: offense I-Form Trp. Opt. R., I-Form WR Outs, Shotgun Deep Outs; defense 4-4 Jet Blitz, 4-3 Medium Zone, Nickel Full Zone. Set Audibles still changes them.
-- **Menu music off or on.** Press X on a 6-button gamepad on the title screen, Game Setup or the season screens. Fight songs and sound effects still play. The setting is saved, and a music note on screen shows it.
-- **Jersey numbers** under the players and in the recaps show single digits without a leading zero.
-- **A medium skin tone** for every team's players.
+- **Default audibles** for every team in a new save: offense I-Form Trp. Opt. R., I-Form WR Outs, Shotgun Deep Outs; defense 4-4 Jet Blitz, 4-3 Medium Zone, Nickel Full Zone. Set Audibles still changes them.
+- **First-down clock:** after a first down the clock stays stopped a little longer (1994: 3 seconds; 2026: in the last 2:00 of a half, until the offense is set, at most 5 seconds).
+- **Game Setup waits** 30 minutes, not 1, before it starts a game on its own.
 
 ### Title screen
 
@@ -328,7 +385,7 @@ Every button and control is in the [online manual](https://www.bw95mod.com/manua
 
 If you only want to remove or fix fatigue, you can use Game Genie codes on the original ROM instead of patching it.
 
-- These are v1.0's fatigue codes: the fixed version halves the original drain per play and recovers 4x faster. They don't include the current fatigue system or the other fixes; for those, use a patch.
+- These codes are a simpler fatigue fix than the patches': the fixed version halves the original drain per play and recovers 4x faster. They don't include the patches' fatigue system or the other fixes; for those, use a patch.
 - The first code in each line, `RZWB-66VG`, is the master code. It skips the game's checksum check, and the game won't start without it.
 - Use them on the unpatched ROM only.
 
@@ -337,7 +394,7 @@ If you only want to remove or fix fatigue, you can use Game Genie codes on the o
 RZWB-66VG+R17A-N6YY
 ```
 
-**Fixed fatigue** (5 codes), v1.0's fatigue fix:
+**Fixed fatigue** (5 codes):
 ```
 RZWB-66VG+BD7A-NF66+FS7A-NYY8+AD7A-NY7C+JD7T-NH7C
 ```
@@ -456,21 +513,21 @@ For anyone digging into the ROM (68000 addresses):
 - **Menu music**: hooks at the sound driver's request (`0x07A6BC`) and stop (`0x07A654`) entries and at its update in the vblank handler (`0x076FE4`); only the menu songs `0x41` and `0x42` are affected.
 - **Season sim**: `0x06F1A8` `move.w $2(a1),d1 ; move.w $4(a1),d2` → `move.w $4(a1),d1 ; move.w $2(a1),d2`, so a team scores by its offense (+2 of its ratings group) against the opponent's defense (+4).
 - **OFF/DEF on Game Setup**: hook `0x0783A0` (code at `0x2D6800`) draws the text under each logo. The shown OVRs come from a table at `0x218000` ("OVR1", then {OFF, DEF} bytes by team slot); the sim reads the 0-100 ratings words.
-- **Season Editions**: 4 MB ROMs (both editions since v2.1.0, on the same engine). Team tables from `0x218000` (OVRs, styles, menu order, end zones, fight songs, Walsh Report pointers), the Walsh Report text from `0x219000`, team data blocks from `0x230000`. 32 KB of save RAM on odd bytes (`0x200001`-`0x20FFFF`): only small copy routines below 2 MB switch it on, and the season screens work on a copy in RAM. Since v2.1.0 the save has room for about 150 season teams and records which build started and last saved a season. A manifest at `0x2DFF00` ("ELV1") tells apps and tools which build a ROM is and where its data lives.
+- **Season Editions**: 4 MB ROMs, both editions on the same engine. Team tables from `0x218000` (OVRs, styles, menu order, end zones, fight songs, Walsh Report pointers), the Walsh Report text from `0x219000`, team data blocks from `0x230000`. 32 KB of save RAM on odd bytes (`0x200001`-`0x20FFFF`): only small copy routines below 2 MB switch it on, and the season screens work on a copy in RAM. The save has room for about 150 season teams and records which build started and last saved a season. A manifest at `0x2DFF00` ("ELV1") tells apps and tools which build a ROM is and where its data lives.
 - **Title screen**: the title image (`0x17C114`) is copied to `0x1F1000`, with the logo moved up and ELEVATED drawn in; the title code's two references to it (`0x078D70`, `0x078DA0`) point to the copy. In the 2026 Season Edition the portrait's cells and palette line 0 hold the new art.
 - **Checksum**: the EA checksum constant at `0x1E6430` and the Sega header checksum are recomputed.
 
 ## Testing
 
-- Play-tested in RetroArch (Genesis Plus GX) and on real hardware (Mega Everdrive Pro), where a v2.0.0 2026 season saved and reloaded fine.
+- Play-tested in RetroArch (Genesis Plus GX) and on real hardware (Mega Everdrive Pro), where a 2026 season saved and reloaded fine.
 - Verified with scripted headless runs (Genesis Plus GX):
   - Each patch applied to the original ROM reproduces the ROM above byte for byte (with Flips, and with a separate BPS decoder).
   - Every patched ROM boots, shows its title screen and plays CPU vs CPU.
-  - v2.1.0, each Season Edition: 3 million frames of CPU-vs-CPU games, 2.4 million frames of random input on both gamepads, games with historic teams, and whole simulated seasons (1994 about 25 points a team, 2026 about 27, no ties); the stack never reaches the mod's RAM.
+  - Each Season Edition: 3 million frames of CPU-vs-CPU games, 2.4 million frames of random input on both gamepads, games with historic teams, and whole simulated seasons (1994 about 25 points a team, 2026 about 27, no ties); the stack never reaches the mod's RAM.
   - Full 2026 seasons from a new season to the champion, every game simulated, in every Postseason setting with random and real schedules: every game played; title games, seeds, pairings and the bracket checked at each round.
   - Pre-snap: 240 plays with random flips at the line, motions (line motion included), defense flips and shifts: every play snapped and ran with nobody off the field, except a few CPU delays of game.
   - Pitches: 46 pitches on 14 option and toss plays with max-speed backs, all caught. The case that fails in the original game (a long pitch after the QB has run) is caught.
-  - Audibles: 12 tries of a CPU pass call against a human Nickel at Champion: 5 audibles to a run, 5 to another pass, 2 none (v1.1.0: 11 runs).
+  - Audibles: 12 tries of a CPU pass call against a human Nickel at Champion: 5 audibles to a run, 5 to another pass, 2 none.
   - Flip Play: the lineups and assignments of all 96 original offensive plays mirror exactly, for both teams; audibles and special teams behave.
   - Every one of the 168 plays can be picked on the play-call screen; the RPO pitch was caught on 24 of 24 tries across defenses.
   - Difficulty: the CPU team's ratings at the snap are exactly +1 (Elite) or +2/+1 (Champion), capped at the maximum; the human team is unchanged.
@@ -485,7 +542,7 @@ For anyone digging into the ROM (68000 addresses):
 Created by JD637. Patches made with Floating IPS.
 
 - Added plays, and 110 of the 2026 Season Edition's teams, come from EA's College Football USA '97.
-- Helmets, logos, wordmarks and uniforms for the other 28 teams were made for this mod.
+- Logos, wordmarks, helmets and uniforms for the other 28 teams, the Speedflex-style helmets for all 138, the current logos and wordmarks, and the 2026 uniforms were made for this mod.
 - 2026 Season Edition rosters are converted from EA Sports College Football 27's player ratings.
 - 1994 Season Edition: 70 of the new teams come from College Football USA '97 and Pacific from College Football USA '96; the new teams' rosters come from 1994 preseason magazines (Athlon, Lindy's, The Sporting News), StatMuse and sports-reference; the real 1994 schedule and bowls from Wikipedia's 1994 team-season pages.
 - Historic teams: 18 come from EA's Bill Walsh College Football (1993), with its rosters (names researched for this mod); the other 14 teams and their rosters were made for this mod.
