@@ -24,7 +24,7 @@ A free mod for **Bill Walsh College Football '95** (Sega Genesis / Mega Drive). 
 This repository contains BPS patches only, no ROM. You need your own copy of the game.
 
 
-## Contents
+# Contents
 
 - [Why Bill Walsh '95?](#why-bill-walsh-95)
 - [Which patch?](#which-patch)
@@ -39,11 +39,11 @@ This repository contains BPS patches only, no ROM. You need your own copy of the
 - [Testing](#testing)
 - [Credits](#credits)
 
-## Why Bill Walsh '95?
+# Why Bill Walsh '95?
 
 In my opinion, Bill Walsh College Football '95 for the Sega Genesis has the greatest gameplay of any 16-bit football game. It has the fun physics and player models of Madden '94, and it introduced windowless passing for the first time in an EA Sports football game. Later games (Madden '95 and College Football USA '96) changed the player models and gameplay significantly and, in my opinion, aren't as fun to play. The biggest problem with BW95 was its broken fatigue system, which this mod fixes, along with the game's other bugs. It also adds the plays, controls, CPU smarts and teams the game was missing.
 
-## Which patch?
+# Which patch?
 
 | Patch | What you get |
 |---|---|
@@ -55,11 +55,15 @@ In my opinion, Bill Walsh College Football '95 for the Sega Genesis has the grea
 
 The patches are in the [`patches`](patches) folder. Both Elevated editions use Fixed Fatigue. Patches for older versions are attached to their [releases](https://github.com/jd6-37/Bill-Walsh-CFB-95-Elevated/releases).
 
-## Features
+# Features
+
+[Original-game fixes](#original-game-fixes) · [More explosive plays](#more-explosive-plays) · [Passing game improvements](#passing-game-improvements) · [Kicking game improvements](#kicking-game-improvements) · [1994 Season Edition with all 107 I-A teams](#1994-season-edition-with-all-107-i-a-teams) · [2026 Season Edition with all 138 FBS teams](#2026-season-edition-with-all-138-fbs-teams) · [Season mode](#season-mode) · [Historic teams](#historic-teams) · [Dynasty](#dynasty) · [Plays](#plays) · [6-button gamepad](#6-button-gamepad) · [Players and ratings](#players-and-ratings) · [CPU and difficulty](#cpu-and-difficulty) · [Look and sound](#look-and-sound) · [Quality of life](#quality-of-life) · [Title screen](#title-screen) · [Known limitations](#known-limitations)
 
 The original-game fixes below are in the patches as shown in their table. Everything else is in both Elevated editions, except where a section says it's for one edition.
 
-### Original-game fixes
+<a name="original-game-fixes"></a>
+
+### <img src="images/icons/section.svg" width="34" height="24" align="absmiddle" alt=""> Original-game fixes
 
 | Fix | Elevated editions | Fixed Fatigue + Fixes | Fixed Fatigue |
 |---|:-:|:-:|:-:|
@@ -105,7 +109,11 @@ In bowl and playoff overtime the original game's CPU could pass up a game-winnin
 
 The play-call art shows the tight end running a post, but in the original game he runs a curl. In the Elevated editions he runs the post.
 
-### More explosive plays
+---
+
+<a name="more-explosive-plays"></a>
+
+### <img src="images/icons/section.svg" width="34" height="24" align="absmiddle" alt=""> More explosive plays
 
 In the original game a ball carrier starts losing speed right away and is down to lineman speed after a few seconds, so breakaway runs crawl after a few yards. Some slowdown is part of the game's design, but it's too much. The Elevated editions reduce it on long runs and runs after the catch, for human- and CPU-controlled teams, so explosive plays happen more often. The ball carrier keeps full speed for about the first 1.5 seconds, then slows down, faster the more tired he is:
 
@@ -115,7 +123,11 @@ In the original game a ball carrier starts losing speed right away and is down t
 | 75–89% | about 3/4 as fast as the original game |
 | below 75% | same as the original game |
 
-### Passing
+---
+
+<a name="passing-game-improvements"></a>
+
+### <img src="images/icons/section.svg" width="34" height="24" align="absmiddle" alt=""> Passing game improvements
 
 <img width="400" height="280" alt="Animation: a 63-yard pass to Miami's #1 Malachi Toney, who adjusts to the ball and catches it in stride" src="images/passing.gif" />
 
@@ -129,12 +141,21 @@ In the original game a ball carrier starts losing speed right away and is down t
 - **No safety from the QB's own drop-back:** near his own goal line, for the first 1.5 seconds the QB doesn't drop out of the back of the end zone. If he scrambles out of it later, it's still a safety.
 - **Auto QB Pass:** the Start menu's "Auto QB Pass - On / Off" (per team, remembered per controller). On (the default) is the original game's behavior, where the CPU takes over your quarterback and runs the play if you don't take control. With Off, your quarterback drops back and holds the ball until you press C.
 
-### Kicking
+---
 
-- **A field-goal distance curve:** the leg rating doesn't set a hard limit. At median accuracy the weakest legs make about 55% from 45 yards, the median kicker about 75% from 45 and 45% from 50, and a 99 about 28% from 60.
-- **Kickoffs:** onside kicks are harder to recover, and a hard hit or dive on a kickoff returner fumbles at most 1 time in 20.
+<a name="kicking-game-improvements"></a>
 
-### 1994 Season Edition with all 107 I-A teams
+### <img src="images/icons/section.svg" width="34" height="24" align="absmiddle" alt=""> Kicking game improvements
+
+- **More realistic field-goal range.** In the original game a kicker's leg rating sets a hard limit: past a certain distance he can't make a field goal at all, so a weak leg misses everything from 50 yards. In Elevated every kicker can try from farther, and his chances drop off gradually as the kick gets longer, the way real field-goal percentages do. Your kicks and the CPU's work the same way.
+- **The CPU kicks by its kicker's range.** In the original game the CPU tries field goals from inside the 29 (inside the 40 in the 1st and 3rd quarters), whoever its kicker is. In Elevated it tries from as far as its own kicker can reliably make: farther with a strong leg, and a little farther on the last play of a half. Late in a half it lets the clock run in field-goal range, saves its timeouts for the kick, and kicks on 4th down even with the clock running.
+- **Fewer kickoff fumbles.** The player who fields a kickoff fumbles less often when he's hit, which also makes onside kicks harder for the kicking team to recover.
+
+---
+
+<a name="1994-season-edition-with-all-107-i-a-teams"></a>
+
+### <img src="images/icons/section.svg" width="34" height="24" align="absmiddle" alt=""> 1994 Season Edition with all 107 I-A teams
 
 - **All 107 Division I-A teams of 1994:** the original game's 36 plus 71 more (from College Football USA '97, and Pacific). On Game Setup the teams are in alphabetical order; hold left or right to scroll fast.
 - **1994 conferences:** SEC, Big Ten, Pac-10, Big Eight, SWC, ACC, Big East, WAC, Big West, MAC and the Independents.
@@ -143,7 +164,11 @@ In the original game a ball carrier starts losing speed right away and is down t
 - **The real 1994 preseason AP poll** starts every new season.
 - **1994 rules:** tied games stay tied, as in 1994. A tied SEC Championship Game plays the tiebreaker the SEC used from 1992: each team gets a possession from the opponent's 25 until one leads after both have had the ball.
 
-### 2026 Season Edition with all 138 FBS teams
+---
+
+<a name="2026-season-edition-with-all-138-fbs-teams"></a>
+
+### <img src="images/icons/section.svg" width="34" height="24" align="absmiddle" alt=""> 2026 Season Edition with all 138 FBS teams
 
 <img width="800" alt="The 28 FBS teams whose logos, wordmarks and helmets were made for this mod, each with its logo, Speedflex-style helmet and wordmark, plus all 110 teams from College Football USA '97" src="images/new_teams_2026.png" />
 
@@ -166,7 +191,11 @@ In the original game a ball carrier starts losing speed right away and is down t
 - **The clock keeps running** after first downs and after a runner goes out of bounds (until the teams line up), except in the last 2:00 of a half. A team can't call two timeouts in a row before a snap. The game clock runs about 4% slower, so games keep about as many plays.
 - **Overtime as today:** every tied game goes to overtime. Each team gets a possession from the opponent's 25; from the 2nd overtime a touchdown must be followed by a two-point try, and from the 3rd the teams alternate two-point tries. The CPU plays it as overtime: no hurry-up offense or spikes, and on 4th down it goes for it when a field goal can't keep it alive.
 
-### Season mode
+---
+
+<a name="season-mode"></a>
+
+### <img src="images/icons/section.svg" width="34" height="24" align="absmiddle" alt=""> Season mode
 
 - **Game Setup**, Play Mode *New Season*:
   - **Schedule:** the real schedule (*Real 1994* or *Real 2026*, the default), with each team's games against I-AA or FCS schools, or *Random* (each conference's games plus random non-conference games, dealt again every season: 11 weeks in 1994, 12 in 2026). Every season starts in Week 0.
@@ -203,7 +232,11 @@ In the original game a ball carrier starts losing speed right away and is down t
 - **Realistic simulated games:** CPU-vs-CPU games score like real seasons (about 25-27 points a team; a team far ahead stops piling on, some drives end in field goals), favorites win about as often as in real seasons, and home teams win about 58%.
 - If one of your teams wins the national title, the end-of-season celebration plays.
 
-### Historic teams
+---
+
+<a name="historic-teams"></a>
+
+### <img src="images/icons/section.svg" width="34" height="24" align="absmiddle" alt=""> Historic teams
 
 Both editions have 32 historic teams for Exhibition games: 18 from the original Bill Walsh College Football (1993) and 14 more from 1995-2025. On Game Setup, go left from the first team.
 
@@ -214,7 +247,11 @@ Alabama '78, Alabama '09, Auburn '83, Boston Col. '84, BYU '84, Clemson '81, Cle
 - Each team has its era's logo, helmet, wordmark, uniforms and end zones, a real roster with names and classes, hand-picked impact players for 13 of them, and a Walsh Report looking back on its season. They can also wear their school's alternate uniforms.
 - The 1993 game's teams keep its ratings, converted to each edition's scale; the greatest stars can rate above today's best players.
 
-### Dynasty
+---
+
+<a name="dynasty"></a>
+
+### <img src="images/icons/section.svg" width="34" height="24" align="absmiddle" alt=""> Dynasty
 
 Play season after season with the **[Dynasty app](https://bw95mod.com/dynasty)** on [bw95mod.com](https://bw95mod.com): it reads your save and ROM after a season, runs the offseason (graduation, recruiting, the transfer portal in 2026, progression, the coaching carousel with real head coaches) and writes a new season ROM. Season mode then plays the app's rosters, names, ratings, schedule, preseason poll and impact players, while Exhibition keeps the built-in rosters. Team Rosters shows redshirt classes (R-FR to R-SR) for players the app redshirts. A ROM without dynasty data plays as before. Both editions.
 
@@ -222,7 +259,11 @@ Play season after season with the **[Dynasty app](https://bw95mod.com/dynasty)**
 
 A season needs 32 KB of save RAM (the original game has 8 KB). It works in RetroArch (Genesis Plus GX) and on a Mega Everdrive Pro. For saves from older versions of the mod, see the [changelog](#changelog).
 
-### Plays
+---
+
+<a name="plays"></a>
+
+### <img src="images/icons/section.svg" width="34" height="24" align="absmiddle" alt=""> Plays
 
 - **67 offensive plays from College Football USA '97**, added as new rows on the existing formation pages, with play art. The CPU calls them too. A few share a name, one to each side, as they do in CF97 (for example two I-FORM HB SWEEPs).
 - **Eight new formations with 100 new plays**, adapted from Madden NFL 97, on two new rows at the start of the formation page: SINGLEBACK, SB 3WR, SB 4WR, PISTOL, 4 WR, EMPTY, TRIPS and SHOTGUN 2RB. The CPU calls them by offense style. To make room, 16 old plays left (PRO FORM's last row, NEAR's 5th row, four each from FAR and I-FORM).
@@ -248,7 +289,11 @@ A season needs 32 KB of save RAM (the original game has 8 KB). It works in Retro
 
   <img width="400" height="280" alt="Animation: on the play-call screen, Z on SWAP HBS puts the second halfback in, and Z again brings the starter back" src="images/swap.gif" />
 
-### 6-button gamepad
+---
+
+<a name="6-button-gamepad"></a>
+
+### <img src="images/icons/section.svg" width="34" height="24" align="absmiddle" alt=""> 6-button gamepad
 
 These need a 6-button gamepad. With a 3-button gamepad the game plays as before.
 
@@ -289,7 +334,11 @@ These need a 6-button gamepad. With a 3-button gamepad the game plays as before.
 - **Alternate uniforms.** On the controller select screen, Y under a team opens a picker for its helmet, jersey and pants (see [Look and sound](#look-and-sound)).
 - **Back to Game Setup.** Z (or B on a 3-button gamepad) on the controller select screen goes back to Game Setup with the teams and settings kept, in Exhibition and Season.
 
-### Players and ratings
+---
+
+<a name="players-and-ratings"></a>
+
+### <img src="images/icons/section.svg" width="34" height="24" align="absmiddle" alt=""> Players and ratings
 
 - **Player names:** on Team Rosters press C to switch between ratings and names with classes ("SO Malachi Toney"). The play recaps name the players: "Pass to #14 Micah Gilbert", "for 12 yards", "Tackle by #9 Chris Jones".
 
@@ -310,7 +359,11 @@ These need a 6-button gamepad. With a 3-button gamepad the game plays as before.
 
 - **Position labels:** cornerbacks are CB1-CB4 (CB1 and CB2 the starters) and the 3rd and 4th receivers WR3 and WR4.
 
-### CPU and difficulty
+---
+
+<a name="cpu-and-difficulty"></a>
+
+### <img src="images/icons/section.svg" width="34" height="24" align="absmiddle" alt=""> CPU and difficulty
 
 - **Difficulty row on Game Setup** (Smart is the default in every mode):
 
@@ -326,13 +379,16 @@ These need a 6-button gamepad. With a 3-button gamepad the game plays as before.
 - **Audibles that are harder to read** (Smart and up). Against your Nickel or Dime the CPU offense usually audibles to a run, but sometimes to another pass; against your 4-4 or Goal Line it's the other way around. Now and then it also checks into another play of the same kind elsewhere on the field. Champion audibles more often.
 - **The defense answers your flip.** When you flip a play, with the FLIP PLAY tile or at the line, a CPU defense mirrors its alignment 9 times in 10, and its assignments follow: zones and rush lanes switch sides, and man defenders pick up the player who has their man's role. It's set again in about a second.
 - **Smarter 4th downs.** The CPU goes for it on 4th and short and more often in your territory, and on 4th and short to medium outside its field-goal range in no man's land. It still plays it safe late in a half and when leading late.
-- **Clock management.** The CPU keeps trying to score at the end of the first half (passes and timeouts instead of running out the clock). In field-goal range late in a half it lets the clock run, saves its timeouts for the kick, and kicks on 4th down even with the clock running.
-- **Field goals by its kicker's range:** about 45 yards for the weakest legs, 49 for the median, 56-57 for a 99; a bit farther on the last play of a half.
+- **Clock management.** The CPU keeps trying to score at the end of the first half (passes and timeouts instead of running out the clock), and it manages the clock and its field-goal tries by its kicker's range (see [Kicking game improvements](#kicking-game-improvements)).
 - **The CPU uses its best players:** its quarterback looks to an impact receiver more in big moments, and every CPU offense leans toward the run or the pass by how its halfback compares with its passing game.
 - **Reworked CPU defenses.** 3-4, 4-3 and Multiple styles, Dime on 3rd and 11+, and some 4-4 in run situations. Nickel and Dime linebackers are picked by rating, and every team uses the same DT1/DT2 and MLB1/MLB2 roster layout.
 - **The CPU runs VEER** with its Option and Power offense styles. The original game never called VEER plays.
 
-### Look and sound
+---
+
+<a name="look-and-sound"></a>
+
+### <img src="images/icons/section.svg" width="34" height="24" align="absmiddle" alt=""> Look and sound
 
 - **Alternate uniforms.** On the controller select screen, Y under a team opens a picker for its helmet, jersey and pants (Up/Down = piece, Left/Right = option, Y = done); the player beside the menu changes as you go. 2026 teams have every alternate and combination they wore that season; 1994 teams have fewer, as in real life; historic teams can wear their school's alternates. The visitor wears the opposite jersey type. CPU teams wear their primary uniform unless you change it.
 
@@ -344,7 +400,11 @@ These need a 6-button gamepad. With a 3-button gamepad the game plays as before.
 - **End zones** in each team's colors, and no registered or trademark marks on any logo.
 - **Jersey numbers** under the players and in the recaps show single digits without a leading zero.
 
-### Quality of life
+---
+
+<a name="quality-of-life"></a>
+
+### <img src="images/icons/section.svg" width="34" height="24" align="absmiddle" alt=""> Quality of life
 
 - **Faster kickoff setup.** After a score the players run to their kickoff spots much faster: about 5 seconds to the kick instead of 13.
 - **Team OFF/DEF ratings on Game Setup**, under each team's logo, as modern-style overall ratings (OVR), from each team's roster.
@@ -354,23 +414,31 @@ These need a 6-button gamepad. With a 3-button gamepad the game plays as before.
 - **First-down clock:** after a first down the clock stays stopped a little longer (1994: 3 seconds; 2026: in the last 2:00 of a half, until the offense is set, at most 5 seconds).
 - **Game Setup waits** 30 minutes, not 1, before it starts a game on its own.
 
-### Title screen
+---
+
+<a name="title-screen"></a>
+
+### <img src="images/icons/section.svg" width="34" height="24" align="absmiddle" alt=""> Title screen
 
 ELEVATED appears in red under '95, so you can tell the patched game from the original at a glance, with "1994 Season Ed." or "2026 Season Ed." under it. The three other patches keep the original title screen. Every patched ROM has the game's built-in checksum corrected, so none needs a Game Genie master code.
 
-### Known limitations
+---
+
+<a name="known-limitations"></a>
+
+### <img src="images/icons/section.svg" width="34" height="24" align="absmiddle" alt=""> Known limitations
 
 - Each added team plays one of the original game's 36 fight songs, so most teams don't play their own.
 - 1994 Season Edition: played regular-season and exhibition games can still end in a tie, as they could in 1994.
 - The historic teams play Exhibition games only.
 
-## Controls
+# Controls
 
 Every button and control is in the [online manual](https://www.bw95mod.com/manual).
 
 **6-button gamepad in RetroArch (Genesis Plus GX):** the patched ROMs tell the emulator they support 6-button gamepads. If X, Y and Z do nothing, set *Quick Menu → Controls → Port 1 Controls → Device Type* to *MD Joypad 6 Button*.
 
-## How to patch
+# How to patch
 
 1. Get an unmodified USA ROM that matches the checksums under [Original ROM required](#original-rom-required).
 2. Apply one patch. **Pick just one of these options**:
@@ -381,7 +449,7 @@ Every button and control is in the [online manual](https://www.bw95mod.com/manua
      - **Or RetroArch soft-patching** (Genesis Plus GX core), no patched file needed: put the `.bps` next to your unzipped ROM and rename it to the same name as the ROM, e.g. `Bill Walsh College Football 95 (USA).md` + `Bill Walsh College Football 95 (USA).bps`. RetroArch applies it when the game loads and your ROM file stays unchanged.
 3. Always patch the original ROM, not an already patched one. The patcher checks your ROM and refuses a different version.
 
-## Game Genie codes (fatigue only, no patching)
+# Game Genie codes (fatigue only, no patching)
 
 If you only want to remove or fix fatigue, you can use Game Genie codes on the original ROM instead of patching it.
 
@@ -402,7 +470,7 @@ RZWB-66VG+BD7A-NF66+FS7A-NYY8+AD7A-NY7C+JD7T-NH7C
 - **In RetroArch:** go to *Quick Menu → Cheats*, add a new cheat, paste the whole line (codes joined with `+`) as its code, then enable it and apply the changes.
 - **On a real Game Genie:** both lines fit (it holds 5 codes).
 
-## Original ROM required
+# Original ROM required
 
 | | |
 |---|---|
@@ -412,7 +480,7 @@ RZWB-66VG+BD7A-NF66+FS7A-NYY8+AD7A-NY7C+JD7T-NH7C
 | SHA-1 | `2ae000f45474b3cdedd08eeca7f5e195959ba689` |
 | SHA-256 | `81a62d8ac659b1be6572220da7722ff73a55802407742d8e6fef3bcc873b9c20` |
 
-## Patched ROMs
+# Patched ROMs
 
 | Patch | Size | CRC32 | SHA-1 | Genesis header checksum |
 |---|---|---|---|---|
@@ -432,7 +500,7 @@ Patch files:
 | `Bill_Walsh_College_Football_95_Fixed_Fatigue_v2_2_0.bps` | 331 bytes | `73c28af91eec51b98300e95651a7f7695a675054f3b6dc3e21260dcff8f8249b` |
 | `Bill_Walsh_College_Football_95_No_Fatigue_v2_2_0.bps` | 44 bytes | `9005796a80bf7c397f2039b6386454ef7b37c0570c2dc5bda33282964b452d73` |
 
-## Changelog
+# Changelog
 
 ### v2.2.0 (2026-12-09)
 - **Passing reworked (both Elevated editions):** improved pass trajectory (longer passes travel faster); receivers now readjust routes after contact to stay on path; receivers follow scramble rules at the end of the route; a CPU-controlled receiver adjusts to the ball in the air; QB accuracy depends on AWARENESS and RANGE on every throw, and receivers run their routes by AWARENESS; tipped passes drop instead of floating; fewer pass interference calls; backs on check-release routes now block before they release; CPU quarterbacks throw to X and Y receivers too.
@@ -489,7 +557,7 @@ Patch files:
 ### Betas
 The `v5` patches that were here before v1.0 were betas. They play the same as v1.0 but have the original title screen. The betas, release candidates and test builds of v1.1.0, v2.0.0, v2.1.0 and v2.2.0 were private.
 
-## Technical notes
+# Technical notes
 
 For anyone digging into the ROM (68000 addresses):
 
@@ -517,7 +585,7 @@ For anyone digging into the ROM (68000 addresses):
 - **Title screen**: the title image (`0x17C114`) is copied to `0x1F1000`, with the logo moved up and ELEVATED drawn in; the title code's two references to it (`0x078D70`, `0x078DA0`) point to the copy. In the 2026 Season Edition the portrait's cells and palette line 0 hold the new art.
 - **Checksum**: the EA checksum constant at `0x1E6430` and the Sega header checksum are recomputed.
 
-## Testing
+# Testing
 
 - Play-tested in RetroArch (Genesis Plus GX) and on real hardware (Mega Everdrive Pro), where a 2026 season saved and reloaded fine.
 - Verified with scripted headless runs (Genesis Plus GX):
@@ -537,7 +605,7 @@ For anyone digging into the ROM (68000 addresses):
   - The 2-point fix was verified by triggering the game's own turnover routine during conversion tries, not with a recorded real fumble.
   - In Fixed Fatigue + Fixes, the season-sim fix was checked in the code (the routine is only used by the sim).
 
-## Credits
+# Credits
 
 Created by JD637. Patches made with Floating IPS.
 
